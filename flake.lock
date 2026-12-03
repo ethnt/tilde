@@ -6316,11 +6316,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1770390347,
-        "narHash": "sha256-dnyMJFJpqtz9TxPg7mLXTElBg+p03AINH+C3lJqQOyE=",
+        "lastModified": 1796222894,
+        "narHash": "sha256-kw9OgEnlkN6yjsnAdnxfCrexOsxJqjVqVUCBhTmSenw=",
         "ref": "refs/heads/main",
-        "rev": "5088b36337b58d0be52f7ef10ce82de6be4bf048",
-        "revCount": 6,
+        "rev": "1db7f3f8af03b46a9f75ec5e317f1502ff55ac41",
+        "revCount": 8,
         "type": "git",
         "url": "ssh://git@github.com/ethnt/pragmatapro"
       },
