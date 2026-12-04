@@ -3,14 +3,18 @@
 
   flake.overlays.python-packages = _: prev: {
     pythonPackagesExtensions = prev.pythonPackagesExtensions ++ [
-      (_: pyprev:
-        prev.lib.genAttrs [ "backrefs" "httpcore2" ] (name:
+      (
+        _: pyprev:
+        prev.lib.genAttrs [ "backrefs" "httpcore2" ] (
+          name:
           if pyprev.python.pythonVersion == "3.12" then
             pyprev.${name}.overridePythonAttrs (_: {
               doCheck = false;
             })
           else
-            pyprev.${name}))
+            pyprev.${name}
+        )
+      )
     ];
   };
 
