@@ -20,11 +20,13 @@ in
 
   programs.mcp.servers = {
     postgres-production = {
+      enabled = false;
       command = toString (
         postgres-mcp-wrapper config.sops.secrets.postgres_mcp_connection_string_production.path
       );
     };
     postgres-development = {
+      enabled = false;
       command = toString (
         postgres-mcp-wrapper config.sops.secrets.postgres_mcp_connection_string_development.path
       );

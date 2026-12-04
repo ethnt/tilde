@@ -87,6 +87,36 @@
         ]
       },
       "locked": {
+        "lastModified": 1782299217,
+        "narHash": "sha256-TqhsEw7SheE8QPpRUiCPA4UpL6qCgRstxkR6dIFD0zs=",
+        "owner": "nialov",
+        "repo": "actions.nix",
+        "rev": "25d2104c420cceacbf5b3935e2dd1dbfabe01d8c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nialov",
+        "repo": "actions.nix",
+        "type": "github"
+      }
+    },
+    "actions-nix_5": {
+      "inputs": {
+        "flake-parts": "flake-parts_13",
+        "git-hooks": "git-hooks_5",
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
         "lastModified": 1778054136,
         "narHash": "sha256-cHQkWpJqeKdQjEtu9oazDhb6QbiVU4lKYNYSrkAINQg=",
         "owner": "nialov",
@@ -103,9 +133,11 @@
     "attic": {
       "inputs": {
         "crane": "crane",
-        "flake-compat": "flake-compat_11",
-        "flake-parts": "flake-parts_17",
+        "flake-compat": "flake-compat_13",
+        "flake-parts": "flake-parts_20",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -120,7 +152,7 @@
           "tilde",
           "nixpkgs"
         ],
-        "nixpkgs-stable": "nixpkgs-stable_6"
+        "nixpkgs-stable": "nixpkgs-stable_7"
       },
       "locked": {
         "lastModified": 1726069220,
@@ -145,10 +177,14 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "llm-agents",
           "nixpkgs"
         ],
         "systems": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -280,15 +316,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1784665499,
-        "narHash": "sha256-9BMxlTxCCDAeoNLtb1a/st7udtTIJep+wpUzquA29VU=",
-        "owner": "nix-community",
+        "lastModified": 1790001035,
+        "narHash": "sha256-1/SLBjSYBzDdDhvLQ83wrzBakyS/xNGgtxHGNuveOEQ=",
+        "owner": "Mic92",
         "repo": "bun2nix",
-        "rev": "0f2a1f0b6f42cebe3b149bf62d38754c5e0e9729",
+        "rev": "07a5bfc8ac36c5370199343fa620b69f63186e33",
         "type": "github"
       },
       "original": {
-        "owner": "nix-community",
+        "owner": "Mic92",
+        "ref": "llm-agents",
         "repo": "bun2nix",
         "type": "github"
       }
@@ -337,6 +374,71 @@
         ]
       },
       "locked": {
+        "lastModified": 1784665499,
+        "narHash": "sha256-9BMxlTxCCDAeoNLtb1a/st7udtTIJep+wpUzquA29VU=",
+        "owner": "nix-community",
+        "repo": "bun2nix",
+        "rev": "0f2a1f0b6f42cebe3b149bf62d38754c5e0e9729",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "bun2nix",
+        "type": "github"
+      }
+    },
+    "bun2nix_5": {
+      "inputs": {
+        "flake-parts": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "llm-agents",
+          "flake-parts"
+        ],
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "llm-agents",
+          "nixpkgs"
+        ],
+        "systems": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "llm-agents",
+          "systems"
+        ],
+        "treefmt-nix": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "llm-agents",
+          "treefmt-nix"
+        ]
+      },
+      "locked": {
         "lastModified": 1778446047,
         "narHash": "sha256-oQvcadh2BCkrog+SGrG6YffKJrveYpjj3TdQJWaKhaM=",
         "owner": "nix-community",
@@ -366,6 +468,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "flake-compat"
         ],
@@ -382,10 +486,14 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "pre-commit-hooks"
         ],
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -432,6 +540,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "cachix",
           "devenv",
@@ -450,12 +560,16 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "cachix",
           "devenv",
           "nixpkgs"
         ],
         "pre-commit-hooks": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -491,8 +605,10 @@
     "cachix_3": {
       "inputs": {
         "devenv": "devenv_5",
-        "flake-compat": "flake-compat_17",
+        "flake-compat": "flake-compat_19",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -541,6 +657,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "attic",
           "nixpkgs"
         ]
@@ -574,6 +692,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "rippkgs",
           "nixpkgs"
         ]
@@ -595,6 +715,8 @@
     "crane_3": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -645,9 +767,9 @@
     "devenv": {
       "inputs": {
         "cachix": "cachix",
-        "flake-compat": "flake-compat_13",
+        "flake-compat": "flake-compat_15",
         "nix": "nix_3",
-        "nixpkgs": "nixpkgs_10",
+        "nixpkgs": "nixpkgs_12",
         "pre-commit-hooks": "pre-commit-hooks_2"
       },
       "locked": {
@@ -680,6 +802,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "cachix",
           "flake-compat"
@@ -698,11 +822,15 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "cachix",
           "nixpkgs"
         ],
         "pre-commit-hooks": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -749,6 +877,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "cachix",
           "devenv",
@@ -756,9 +886,11 @@
           "flake-compat"
         ],
         "nix": "nix",
-        "nixpkgs": "nixpkgs_8",
+        "nixpkgs": "nixpkgs_10",
         "poetry2nix": "poetry2nix",
         "pre-commit-hooks": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -796,9 +928,11 @@
     "devenv_4": {
       "inputs": {
         "cachix": "cachix_3",
-        "flake-compat": "flake-compat_19",
+        "flake-compat": "flake-compat_21",
         "nix": "nix_5",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -849,14 +983,18 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "cachix",
           "flake-compat"
         ],
         "nix": "nix_4",
-        "nixpkgs": "nixpkgs_12",
+        "nixpkgs": "nixpkgs_14",
         "poetry2nix": "poetry2nix_2",
         "pre-commit-hooks": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -893,9 +1031,11 @@
     },
     "devenv_6": {
       "inputs": {
-        "flake-compat": "flake-compat_22",
+        "flake-compat": "flake-compat_24",
         "nix": "nix_6",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -945,6 +1085,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixvim",
           "nixpkgs"
         ]
@@ -979,6 +1121,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "rippkgs",
           "nixpkgs"
         ]
@@ -1001,6 +1145,8 @@
       "inputs": {
         "flake-utils": "flake-utils_21",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -1089,11 +1235,11 @@
         "nixpkgs-stable": "nixpkgs-stable_3"
       },
       "locked": {
-        "lastModified": 1787650344,
-        "narHash": "sha256-32la5GMQSrtTmynUaP8n7vLeogQ61PmQzQCy3QEZkaQ=",
+        "lastModified": 1790954170,
+        "narHash": "sha256-QrfSqFZRnSwyENhbq3MR2Ucf88lJZz1hEHno+sncEMs=",
         "owner": "nix-community",
         "repo": "emacs-overlay",
-        "rev": "310a9af807997c395d816ae827f7d91692eeb4f2",
+        "rev": "efb82d7534ba8ba7767a8d8267cd572c41f774da",
         "type": "github"
       },
       "original": {
@@ -1116,11 +1262,11 @@
         "nixpkgs-stable": "nixpkgs-stable_4"
       },
       "locked": {
-        "lastModified": 1781094374,
-        "narHash": "sha256-Wq7wnV+WwNPuEOV1d9ntsi/vyCIqncBDSgVsgXPnImA=",
+        "lastModified": 1787650344,
+        "narHash": "sha256-32la5GMQSrtTmynUaP8n7vLeogQ61PmQzQCy3QEZkaQ=",
         "owner": "nix-community",
         "repo": "emacs-overlay",
-        "rev": "b18d638bb31bd254ab7c34f1c56b9cfd231e6853",
+        "rev": "310a9af807997c395d816ae827f7d91692eeb4f2",
         "type": "github"
       },
       "original": {
@@ -1145,6 +1291,37 @@
         "nixpkgs-stable": "nixpkgs-stable_5"
       },
       "locked": {
+        "lastModified": 1781094374,
+        "narHash": "sha256-Wq7wnV+WwNPuEOV1d9ntsi/vyCIqncBDSgVsgXPnImA=",
+        "owner": "nix-community",
+        "repo": "emacs-overlay",
+        "rev": "b18d638bb31bd254ab7c34f1c56b9cfd231e6853",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "emacs-overlay",
+        "type": "github"
+      }
+    },
+    "emacs-overlay_6": {
+      "inputs": {
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "nixpkgs"
+        ],
+        "nixpkgs-stable": "nixpkgs-stable_6"
+      },
+      "locked": {
         "lastModified": 1775925499,
         "narHash": "sha256-yDiy4gqHJyHe4gliPyNabgXTJKXfddKr91MENiAJ22k=",
         "owner": "nix-community",
@@ -1161,6 +1338,8 @@
     "fenix": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -1195,6 +1374,8 @@
     "fenix_2": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -1247,11 +1428,11 @@
     "flake-compat_10": {
       "flake": false,
       "locked": {
-        "lastModified": 1733328505,
-        "narHash": "sha256-NeCCThCEP3eCl2l/+27kNNK7QrwZB1IJCrXfrbv5oqU=",
+        "lastModified": 1767039857,
+        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
         "owner": "edolstra",
         "repo": "flake-compat",
-        "rev": "ff81ac966bb2cae68946d5ed5fc4994f96d0ffec",
+        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
         "type": "github"
       },
       "original": {
@@ -1263,11 +1444,11 @@
     "flake-compat_11": {
       "flake": false,
       "locked": {
-        "lastModified": 1696426674,
-        "narHash": "sha256-kvjfFW7WAETZlt09AgDn1MrtKzP7t90Vf7vypd3OL1U=",
+        "lastModified": 1767039857,
+        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
         "owner": "edolstra",
         "repo": "flake-compat",
-        "rev": "0f9255e01c2351cc7d116c072cb317785dd33b33",
+        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
         "type": "github"
       },
       "original": {
@@ -1279,11 +1460,11 @@
     "flake-compat_12": {
       "flake": false,
       "locked": {
-        "lastModified": 1673956053,
-        "narHash": "sha256-4gtG9iQuiKITOjNQQeQIpoIB6b16fm+504Ch3sNKLd8=",
+        "lastModified": 1733328505,
+        "narHash": "sha256-NeCCThCEP3eCl2l/+27kNNK7QrwZB1IJCrXfrbv5oqU=",
         "owner": "edolstra",
         "repo": "flake-compat",
-        "rev": "35bb57c0c8d8b62bbfd284272c928ceb64ddbde9",
+        "rev": "ff81ac966bb2cae68946d5ed5fc4994f96d0ffec",
         "type": "github"
       },
       "original": {
@@ -1311,36 +1492,6 @@
     "flake-compat_14": {
       "flake": false,
       "locked": {
-        "lastModified": 1696426674,
-        "narHash": "sha256-kvjfFW7WAETZlt09AgDn1MrtKzP7t90Vf7vypd3OL1U=",
-        "owner": "edolstra",
-        "repo": "flake-compat",
-        "rev": "0f9255e01c2351cc7d116c072cb317785dd33b33",
-        "type": "github"
-      },
-      "original": {
-        "owner": "edolstra",
-        "repo": "flake-compat",
-        "type": "github"
-      }
-    },
-    "flake-compat_15": {
-      "locked": {
-        "lastModified": 1696426674,
-        "narHash": "sha256-kvjfFW7WAETZlt09AgDn1MrtKzP7t90Vf7vypd3OL1U=",
-        "rev": "0f9255e01c2351cc7d116c072cb317785dd33b33",
-        "revCount": 57,
-        "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/edolstra/flake-compat/1.0.1/018afb31-abd1-7bff-a5e4-cff7e18efb7a/source.tar.gz"
-      },
-      "original": {
-        "type": "tarball",
-        "url": "https://flakehub.com/f/edolstra/flake-compat/1.tar.gz"
-      }
-    },
-    "flake-compat_16": {
-      "flake": false,
-      "locked": {
         "lastModified": 1673956053,
         "narHash": "sha256-4gtG9iQuiKITOjNQQeQIpoIB6b16fm+504Ch3sNKLd8=",
         "owner": "edolstra",
@@ -1354,7 +1505,7 @@
         "type": "github"
       }
     },
-    "flake-compat_17": {
+    "flake-compat_15": {
       "flake": false,
       "locked": {
         "lastModified": 1696426674,
@@ -1370,7 +1521,7 @@
         "type": "github"
       }
     },
-    "flake-compat_18": {
+    "flake-compat_16": {
       "flake": false,
       "locked": {
         "lastModified": 1696426674,
@@ -1378,6 +1529,36 @@
         "owner": "edolstra",
         "repo": "flake-compat",
         "rev": "0f9255e01c2351cc7d116c072cb317785dd33b33",
+        "type": "github"
+      },
+      "original": {
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-compat_17": {
+      "locked": {
+        "lastModified": 1696426674,
+        "narHash": "sha256-kvjfFW7WAETZlt09AgDn1MrtKzP7t90Vf7vypd3OL1U=",
+        "rev": "0f9255e01c2351cc7d116c072cb317785dd33b33",
+        "revCount": 57,
+        "type": "tarball",
+        "url": "https://api.flakehub.com/f/pinned/edolstra/flake-compat/1.0.1/018afb31-abd1-7bff-a5e4-cff7e18efb7a/source.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://flakehub.com/f/edolstra/flake-compat/1.tar.gz"
+      }
+    },
+    "flake-compat_18": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1673956053,
+        "narHash": "sha256-4gtG9iQuiKITOjNQQeQIpoIB6b16fm+504Ch3sNKLd8=",
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "rev": "35bb57c0c8d8b62bbfd284272c928ceb64ddbde9",
         "type": "github"
       },
       "original": {
@@ -1421,11 +1602,11 @@
     "flake-compat_20": {
       "flake": false,
       "locked": {
-        "lastModified": 1673956053,
-        "narHash": "sha256-4gtG9iQuiKITOjNQQeQIpoIB6b16fm+504Ch3sNKLd8=",
+        "lastModified": 1696426674,
+        "narHash": "sha256-kvjfFW7WAETZlt09AgDn1MrtKzP7t90Vf7vypd3OL1U=",
         "owner": "edolstra",
         "repo": "flake-compat",
-        "rev": "35bb57c0c8d8b62bbfd284272c928ceb64ddbde9",
+        "rev": "0f9255e01c2351cc7d116c072cb317785dd33b33",
         "type": "github"
       },
       "original": {
@@ -1467,6 +1648,38 @@
       }
     },
     "flake-compat_23": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1696426674,
+        "narHash": "sha256-kvjfFW7WAETZlt09AgDn1MrtKzP7t90Vf7vypd3OL1U=",
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "rev": "0f9255e01c2351cc7d116c072cb317785dd33b33",
+        "type": "github"
+      },
+      "original": {
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-compat_24": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1673956053,
+        "narHash": "sha256-4gtG9iQuiKITOjNQQeQIpoIB6b16fm+504Ch3sNKLd8=",
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "rev": "35bb57c0c8d8b62bbfd284272c928ceb64ddbde9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-compat_25": {
       "flake": false,
       "locked": {
         "lastModified": 1673956053,
@@ -1583,13 +1796,13 @@
       "locked": {
         "lastModified": 1767039857,
         "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
-        "owner": "edolstra",
+        "owner": "NixOS",
         "repo": "flake-compat",
         "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
         "type": "github"
       },
       "original": {
-        "owner": "edolstra",
+        "owner": "NixOS",
         "repo": "flake-compat",
         "type": "github"
       }
@@ -1629,6 +1842,80 @@
         ]
       },
       "locked": {
+        "lastModified": 1778716662,
+        "narHash": "sha256-m1Yf0wZ8j1OHjTc2UwHwyQRSnNeSgLJOd7q5Y45hzi4=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "f7c1a2d347e4c52d5fb8d10cb4d94b5884e546fb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_11": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib_4"
+      },
+      "locked": {
+        "lastModified": 1787559586,
+        "narHash": "sha256-onL0VLf9vPllmT0H/OlURIU5r5t5WIEl7t4tVNKT0Nw=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "9d0d87172c374f89da73c1cfe6d81ae62feac1f1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_12": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "llm-agents",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1787559586,
+        "narHash": "sha256-onL0VLf9vPllmT0H/OlURIU5r5t5WIEl7t4tVNKT0Nw=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "9d0d87172c374f89da73c1cfe6d81ae62feac1f1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_13": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "actions-nix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
         "lastModified": 1768135262,
         "narHash": "sha256-PVvu7OqHBGWN16zSi6tEmPwwHQ4rLPU9Plvs8/1TUBY=",
         "owner": "hercules-ci",
@@ -1642,9 +1929,9 @@
         "type": "github"
       }
     },
-    "flake-parts_11": {
+    "flake-parts_14": {
       "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_4"
+        "nixpkgs-lib": "nixpkgs-lib_5"
       },
       "locked": {
         "lastModified": 1778716662,
@@ -1660,9 +1947,11 @@
         "type": "github"
       }
     },
-    "flake-parts_12": {
+    "flake-parts_15": {
       "inputs": {
         "nixpkgs-lib": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -1687,9 +1976,9 @@
         "type": "github"
       }
     },
-    "flake-parts_13": {
+    "flake-parts_16": {
       "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_5"
+        "nixpkgs-lib": "nixpkgs-lib_6"
       },
       "locked": {
         "lastModified": 1775087534,
@@ -1705,9 +1994,9 @@
         "type": "github"
       }
     },
-    "flake-parts_14": {
+    "flake-parts_17": {
       "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_6"
+        "nixpkgs-lib": "nixpkgs-lib_7"
       },
       "locked": {
         "lastModified": 1743550720,
@@ -1723,9 +2012,11 @@
         "type": "github"
       }
     },
-    "flake-parts_15": {
+    "flake-parts_18": {
       "inputs": {
         "nixpkgs-lib": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -1754,101 +2045,16 @@
         "type": "github"
       }
     },
-    "flake-parts_16": {
-      "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_7"
-      },
-      "locked": {
-        "lastModified": 1712014858,
-        "narHash": "sha256-sB4SWl2lX95bExY2gMFG5HIzvva5AVMJd4Igm+GpZNw=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "9126214d0a59633752a136528f5f3b9aa8565b7d",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_17": {
-      "inputs": {
-        "nixpkgs-lib": [
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "attic",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1722555600,
-        "narHash": "sha256-XOQkdLafnb/p9ij77byFQjDf5m5QYl9b2REiVClC+x4=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "8471fe90ad337a8074e957b69ca4d0089218391d",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_18": {
-      "inputs": {
-        "nixpkgs-lib": [
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "devenv",
-          "nix",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1712014858,
-        "narHash": "sha256-sB4SWl2lX95bExY2gMFG5HIzvva5AVMJd4Igm+GpZNw=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "9126214d0a59633752a136528f5f3b9aa8565b7d",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
     "flake-parts_19": {
       "inputs": {
         "nixpkgs-lib": "nixpkgs-lib_8"
       },
       "locked": {
-        "lastModified": 1726153070,
-        "narHash": "sha256-HO4zgY0ekfwO5bX0QH/3kJ/h4KvUDFZg8YpkNwIbg1U=",
+        "lastModified": 1712014858,
+        "narHash": "sha256-sB4SWl2lX95bExY2gMFG5HIzvva5AVMJd4Igm+GpZNw=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "bcef6817a8b2aa20a5a6dbb19b43e63c5bf8619a",
+        "rev": "9126214d0a59633752a136528f5f3b9aa8565b7d",
         "type": "github"
       },
       "original": {
@@ -1890,6 +2096,97 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
+          "attic",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1722555600,
+        "narHash": "sha256-XOQkdLafnb/p9ij77byFQjDf5m5QYl9b2REiVClC+x4=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "8471fe90ad337a8074e957b69ca4d0089218391d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_21": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "devenv",
+          "nix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1712014858,
+        "narHash": "sha256-sB4SWl2lX95bExY2gMFG5HIzvva5AVMJd4Igm+GpZNw=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "9126214d0a59633752a136528f5f3b9aa8565b7d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_22": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib_9"
+      },
+      "locked": {
+        "lastModified": 1726153070,
+        "narHash": "sha256-HO4zgY0ekfwO5bX0QH/3kJ/h4KvUDFZg8YpkNwIbg1U=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "bcef6817a8b2aa20a5a6dbb19b43e63c5bf8619a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_23": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixvim",
           "nixpkgs"
         ]
@@ -1908,9 +2205,9 @@
         "type": "github"
       }
     },
-    "flake-parts_21": {
+    "flake-parts_24": {
       "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_9"
+        "nixpkgs-lib": "nixpkgs-lib_10"
       },
       "locked": {
         "lastModified": 1712014858,
@@ -1926,9 +2223,9 @@
         "type": "github"
       }
     },
-    "flake-parts_22": {
+    "flake-parts_25": {
       "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_10"
+        "nixpkgs-lib": "nixpkgs-lib_11"
       },
       "locked": {
         "lastModified": 1706830856,
@@ -1944,9 +2241,9 @@
         "type": "github"
       }
     },
-    "flake-parts_23": {
+    "flake-parts_26": {
       "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_11"
+        "nixpkgs-lib": "nixpkgs-lib_12"
       },
       "locked": {
         "lastModified": 1701473968,
@@ -1962,9 +2259,11 @@
         "type": "github"
       }
     },
-    "flake-parts_24": {
+    "flake-parts_27": {
       "inputs": {
         "nixpkgs-lib": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -1997,9 +2296,9 @@
         "type": "github"
       }
     },
-    "flake-parts_25": {
+    "flake-parts_28": {
       "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_12"
+        "nixpkgs-lib": "nixpkgs-lib_13"
       },
       "locked": {
         "lastModified": 1712014858,
@@ -2015,9 +2314,9 @@
         "type": "github"
       }
     },
-    "flake-parts_26": {
+    "flake-parts_29": {
       "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_13"
+        "nixpkgs-lib": "nixpkgs-lib_14"
       },
       "locked": {
         "lastModified": 1706830856,
@@ -2025,24 +2324,6 @@
         "owner": "hercules-ci",
         "repo": "flake-parts",
         "rev": "b253292d9c0a5ead9bc98c4e9a26c6312e27d69f",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_27": {
-      "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_14"
-      },
-      "locked": {
-        "lastModified": 1701473968,
-        "narHash": "sha256-YcVE5emp1qQ8ieHUnxt1wCZCC3ZfAS+SRRWZ2TMda7E=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "34fed993f1674c8d06d58b37ce1e0fe5eebcb9f5",
         "type": "github"
       },
       "original": {
@@ -2064,6 +2345,24 @@
         "owner": "hercules-ci",
         "repo": "flake-parts",
         "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_30": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib_15"
+      },
+      "locked": {
+        "lastModified": 1701473968,
+        "narHash": "sha256-YcVE5emp1qQ8ieHUnxt1wCZCC3ZfAS+SRRWZ2TMda7E=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "34fed993f1674c8d06d58b37ce1e0fe5eebcb9f5",
         "type": "github"
       },
       "original": {
@@ -2166,11 +2465,11 @@
         "nixpkgs-lib": "nixpkgs-lib_3"
       },
       "locked": {
-        "lastModified": 1787559586,
-        "narHash": "sha256-onL0VLf9vPllmT0H/OlURIU5r5t5WIEl7t4tVNKT0Nw=",
+        "lastModified": 1790898470,
+        "narHash": "sha256-zTwuwezD0w3hpga6a6P8emidzAZFyWqlNeRBlpWOOl8=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "9d0d87172c374f89da73c1cfe6d81ae62feac1f1",
+        "rev": "024633cd702b10285db5cb19b40ad48d2399ba60",
         "type": "github"
       },
       "original": {
@@ -2191,11 +2490,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1787559586,
-        "narHash": "sha256-onL0VLf9vPllmT0H/OlURIU5r5t5WIEl7t4tVNKT0Nw=",
+        "lastModified": 1790898470,
+        "narHash": "sha256-zTwuwezD0w3hpga6a6P8emidzAZFyWqlNeRBlpWOOl8=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "9d0d87172c374f89da73c1cfe6d81ae62feac1f1",
+        "rev": "024633cd702b10285db5cb19b40ad48d2399ba60",
         "type": "github"
       },
       "original": {
@@ -2211,6 +2510,21 @@
         "owner": "srid",
         "repo": "flake-root",
         "rev": "b759a56851e10cb13f6b8e5698af7b59c44be26e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "srid",
+        "repo": "flake-root",
+        "type": "github"
+      }
+    },
+    "flake-root_10": {
+      "locked": {
+        "lastModified": 1692742795,
+        "narHash": "sha256-f+Y0YhVCIJ06LemO+3Xx00lIcqQxSKJHXT/yk1RTKxw=",
+        "owner": "srid",
+        "repo": "flake-root",
+        "rev": "d9a70d9c7a5fd7f3258ccf48da9335e9b47c3937",
         "type": "github"
       },
       "original": {
@@ -2311,11 +2625,11 @@
     },
     "flake-root_8": {
       "locked": {
-        "lastModified": 1692742795,
-        "narHash": "sha256-f+Y0YhVCIJ06LemO+3Xx00lIcqQxSKJHXT/yk1RTKxw=",
+        "lastModified": 1723604017,
+        "narHash": "sha256-rBtQ8gg+Dn4Sx/s+pvjdq3CB2wQNzx9XGFq/JVGCB6k=",
         "owner": "srid",
         "repo": "flake-root",
-        "rev": "d9a70d9c7a5fd7f3258ccf48da9335e9b47c3937",
+        "rev": "b759a56851e10cb13f6b8e5698af7b59c44be26e",
         "type": "github"
       },
       "original": {
@@ -2341,7 +2655,7 @@
     },
     "flake-utils": {
       "inputs": {
-        "systems": "systems_5"
+        "systems": "systems_6"
       },
       "locked": {
         "lastModified": 1731533236,
@@ -2359,7 +2673,7 @@
     },
     "flake-utils_10": {
       "inputs": {
-        "systems": "systems_8"
+        "systems": "systems_9"
       },
       "locked": {
         "lastModified": 1710146030,
@@ -2377,7 +2691,7 @@
     },
     "flake-utils_11": {
       "inputs": {
-        "systems": "systems_9"
+        "systems": "systems_10"
       },
       "locked": {
         "lastModified": 1701680307,
@@ -2395,7 +2709,7 @@
     },
     "flake-utils_12": {
       "inputs": {
-        "systems": "systems_10"
+        "systems": "systems_11"
       },
       "locked": {
         "lastModified": 1689068808,
@@ -2413,7 +2727,7 @@
     },
     "flake-utils_13": {
       "inputs": {
-        "systems": "systems_11"
+        "systems": "systems_12"
       },
       "locked": {
         "lastModified": 1701680307,
@@ -2431,7 +2745,7 @@
     },
     "flake-utils_14": {
       "inputs": {
-        "systems": "systems_12"
+        "systems": "systems_13"
       },
       "locked": {
         "lastModified": 1701680307,
@@ -2524,7 +2838,7 @@
     },
     "flake-utils_2": {
       "inputs": {
-        "systems": "systems_6"
+        "systems": "systems_7"
       },
       "locked": {
         "lastModified": 1731533236,
@@ -2542,7 +2856,7 @@
     },
     "flake-utils_20": {
       "inputs": {
-        "systems": "systems_13"
+        "systems": "systems_14"
       },
       "locked": {
         "lastModified": 1701680307,
@@ -2560,7 +2874,7 @@
     },
     "flake-utils_21": {
       "inputs": {
-        "systems": "systems_14"
+        "systems": "systems_15"
       },
       "locked": {
         "lastModified": 1701680307,
@@ -2578,7 +2892,7 @@
     },
     "flake-utils_22": {
       "inputs": {
-        "systems": "systems_15"
+        "systems": "systems_16"
       },
       "locked": {
         "lastModified": 1685518550,
@@ -2596,7 +2910,7 @@
     },
     "flake-utils_23": {
       "inputs": {
-        "systems": "systems_16"
+        "systems": "systems_17"
       },
       "locked": {
         "lastModified": 1701680307,
@@ -2614,7 +2928,7 @@
     },
     "flake-utils_24": {
       "inputs": {
-        "systems": "systems_17"
+        "systems": "systems_18"
       },
       "locked": {
         "lastModified": 1685518550,
@@ -2632,7 +2946,7 @@
     },
     "flake-utils_25": {
       "inputs": {
-        "systems": "systems_18"
+        "systems": "systems_19"
       },
       "locked": {
         "lastModified": 1701680307,
@@ -2650,7 +2964,7 @@
     },
     "flake-utils_26": {
       "inputs": {
-        "systems": "systems_19"
+        "systems": "systems_20"
       },
       "locked": {
         "lastModified": 1731533236,
@@ -2668,7 +2982,7 @@
     },
     "flake-utils_3": {
       "inputs": {
-        "systems": "systems_7"
+        "systems": "systems_8"
       },
       "locked": {
         "lastModified": 1689068808,
@@ -2865,6 +3179,37 @@
         ]
       },
       "locked": {
+        "lastModified": 1781733627,
+        "narHash": "sha256-U3yTuGBnmXvXoQI3qkpfEDsn9RovQPAjN7ndRco+3u0=",
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "rev": "3bbec39bc90eadfa031e6f3b77272f3f60803e39",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "type": "github"
+      }
+    },
+    "git-hooks_5": {
+      "inputs": {
+        "flake-compat": "flake-compat_9",
+        "gitignore": "gitignore_5",
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "actions-nix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
         "lastModified": 1769069492,
         "narHash": "sha256-Efs3VUPelRduf3PpfPP2ovEB4CXT7vHf8W+xc49RL/U=",
         "owner": "cachix",
@@ -2878,9 +3223,11 @@
         "type": "github"
       }
     },
-    "git-hooks_5": {
+    "git-hooks_6": {
       "inputs": {
         "flake-compat": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -2896,8 +3243,10 @@
           "nixvim",
           "flake-compat"
         ],
-        "gitignore": "gitignore_6",
+        "gitignore": "gitignore_7",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -2914,6 +3263,8 @@
           "nixpkgs"
         ],
         "nixpkgs-stable": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -2985,6 +3336,46 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "nixvim",
+          "pre-commit-hooks",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1703887061,
+        "narHash": "sha256-gGPa9qWNc6eCXT/+Z5/zMkyYOuRZqeFZBDbopNZQkuY=",
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "rev": "43e1aa1308018f37118e34d3a9cb4f5e75dc11d5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "gitignore.nix",
+        "type": "github"
+      }
+    },
+    "gitignore_11": {
+      "inputs": {
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "pre-commit-hooks",
           "nixpkgs"
@@ -3004,9 +3395,11 @@
         "type": "github"
       }
     },
-    "gitignore_11": {
+    "gitignore_12": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -3131,12 +3524,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "devenv",
-          "pre-commit-hooks",
+          "actions-nix",
+          "git-hooks",
           "nixpkgs"
         ]
       },
@@ -3169,8 +3558,10 @@
           "tilde",
           "tilde-secrets",
           "tilde",
-          "nixvim",
-          "git-hooks",
+          "tilde-secrets",
+          "tilde",
+          "devenv",
+          "pre-commit-hooks",
           "nixpkgs"
         ]
       },
@@ -3205,18 +3596,17 @@
           "tilde",
           "tilde-secrets",
           "tilde",
-          "devenv",
-          "cachix",
-          "pre-commit-hooks",
+          "nixvim",
+          "git-hooks",
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1703887061,
-        "narHash": "sha256-gGPa9qWNc6eCXT/+Z5/zMkyYOuRZqeFZBDbopNZQkuY=",
+        "lastModified": 1709087332,
+        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
         "owner": "hercules-ci",
         "repo": "gitignore.nix",
-        "rev": "43e1aa1308018f37118e34d3a9cb4f5e75dc11d5",
+        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
         "type": "github"
       },
       "original": {
@@ -3242,7 +3632,10 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
+          "cachix",
           "pre-commit-hooks",
           "nixpkgs"
         ]
@@ -3278,7 +3671,9 @@
           "tilde",
           "tilde-secrets",
           "tilde",
-          "nixvim",
+          "tilde-secrets",
+          "tilde",
+          "devenv",
           "pre-commit-hooks",
           "nixpkgs"
         ]
@@ -3313,6 +3708,45 @@
       },
       "original": {
         "owner": "nix-community",
+        "repo": "haumea",
+        "type": "github"
+      }
+    },
+    "haumea_10": {
+      "inputs": {
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1685133229,
+        "narHash": "sha256-FePm/Gi9PBSNwiDFq3N+DWdfxFq0UKsVVTJS3cQPn94=",
+        "owner": "nix-community",
+        "repo": "haumea",
+        "rev": "34dd58385092a23018748b50f9b23de6266dffc2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "ref": "v0.2.2",
         "repo": "haumea",
         "type": "github"
       }
@@ -3376,11 +3810,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1781052891,
-        "narHash": "sha256-MGVuJUHO+eMf5vYuEuCRc+CUKObOudO2ptvw690P9Hk=",
+        "lastModified": 1787503743,
+        "narHash": "sha256-+j7OOYezVrLpPQTUoSv6vlz551Zh+GbCg0tkjaJpDg4=",
         "owner": "nix-community",
         "repo": "haumea",
-        "rev": "7f2452e720b07570cebda6c17c0357e9b5429012",
+        "rev": "252218e686de786f45311c323e105bd4340c2179",
         "type": "github"
       },
       "original": {
@@ -3404,11 +3838,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1775588949,
-        "narHash": "sha256-Dui1kPYl9SyK4sT9dG5KStp2f8a8CsbG8pRWSyEPcrU=",
+        "lastModified": 1781052891,
+        "narHash": "sha256-MGVuJUHO+eMf5vYuEuCRc+CUKObOudO2ptvw690P9Hk=",
         "owner": "nix-community",
         "repo": "haumea",
-        "rev": "efc8797aba90f740b9ddf7a6c8eaf6baf226ae77",
+        "rev": "7f2452e720b07570cebda6c17c0357e9b5429012",
         "type": "github"
       },
       "original": {
@@ -3434,11 +3868,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1708375098,
-        "narHash": "sha256-DaFJp3wDHgOqx98U0SF57bXaH2Orp106c+jSdPCVu1E=",
+        "lastModified": 1775588949,
+        "narHash": "sha256-Dui1kPYl9SyK4sT9dG5KStp2f8a8CsbG8pRWSyEPcrU=",
         "owner": "nix-community",
         "repo": "haumea",
-        "rev": "ec6350fd9353e7f27ce0e85d31f82e3ed73e4d70",
+        "rev": "efc8797aba90f740b9ddf7a6c8eaf6baf226ae77",
         "type": "github"
       },
       "original": {
@@ -3500,16 +3934,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1685133229,
-        "narHash": "sha256-FePm/Gi9PBSNwiDFq3N+DWdfxFq0UKsVVTJS3cQPn94=",
+        "lastModified": 1708375098,
+        "narHash": "sha256-DaFJp3wDHgOqx98U0SF57bXaH2Orp106c+jSdPCVu1E=",
         "owner": "nix-community",
         "repo": "haumea",
-        "rev": "34dd58385092a23018748b50f9b23de6266dffc2",
+        "rev": "ec6350fd9353e7f27ce0e85d31f82e3ed73e4d70",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
-        "ref": "v0.2.2",
         "repo": "haumea",
         "type": "github"
       }
@@ -3588,6 +4021,44 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1706473109,
+        "narHash": "sha256-iyuAvpKTsq2u23Cr07RcV5XlfKExrG8gRpF75hf1uVc=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "d634c3abafa454551f2083b054cd95c3f287be61",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "home-manager_11": {
+      "inputs": {
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixvim",
           "nixpkgs"
         ]
@@ -3606,9 +4077,11 @@
         "type": "github"
       }
     },
-    "home-manager_11": {
+    "home-manager_12": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -3675,16 +4148,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1787377438,
-        "narHash": "sha256-Sxu1NLTD/Ern6hFGLlZmtKCSct3YQXZI/lls8RE1XeM=",
+        "lastModified": 1790955005,
+        "narHash": "sha256-EEQKUylD8zuRTmDFX4rbwsHQ+iZhqqOldYcFN8SLcE0=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "65258d5c65a250189fde2e35f490d15e064c4c62",
+        "rev": "0560d64401a6d5370732a69d08bc4a6b135962d9",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
-        "ref": "release-26.05",
         "repo": "home-manager",
         "type": "github"
       }
@@ -3702,11 +4174,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1781063120,
-        "narHash": "sha256-1UIF/mDJluwJQjmmcZ2j1L2+mjYsefe82QCLj0TYSOg=",
+        "lastModified": 1787377438,
+        "narHash": "sha256-Sxu1NLTD/Ern6hFGLlZmtKCSct3YQXZI/lls8RE1XeM=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "baa46aeb6d02e0ba13de67cd35e3d57aedfacf01",
+        "rev": "65258d5c65a250189fde2e35f490d15e064c4c62",
         "type": "github"
       },
       "original": {
@@ -3731,15 +4203,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1775900011,
-        "narHash": "sha256-QUGu6CJYFQ5AWVV0n3/FsJyV+1/gj7HSDx68/SX9pwM=",
+        "lastModified": 1781063120,
+        "narHash": "sha256-1UIF/mDJluwJQjmmcZ2j1L2+mjYsefe82QCLj0TYSOg=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "b0569dc6ec1e6e7fefd8f6897184e4c191cd768e",
+        "rev": "baa46aeb6d02e0ba13de67cd35e3d57aedfacf01",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
+        "ref": "release-26.05",
         "repo": "home-manager",
         "type": "github"
       }
@@ -3761,11 +4234,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1745802917,
-        "narHash": "sha256-hI7BmIwKagCJlQdVgwxs1sLY2d8i97srcqT+OrhBDao=",
+        "lastModified": 1775900011,
+        "narHash": "sha256-QUGu6CJYFQ5AWVV0n3/FsJyV+1/gj7HSDx68/SX9pwM=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "9c46dc881c2afcb50ac9ae9f1c36b2a4ebba3c8a",
+        "rev": "b0569dc6ec1e6e7fefd8f6897184e4c191cd768e",
         "type": "github"
       },
       "original": {
@@ -3793,11 +4266,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1726308872,
-        "narHash": "sha256-d4vwO5N4RsLnCY7k5tY9xbdYDWQsY3RDMeUoIa4ms2A=",
+        "lastModified": 1745802917,
+        "narHash": "sha256-hI7BmIwKagCJlQdVgwxs1sLY2d8i97srcqT+OrhBDao=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "6c1a461a444e6ccb3f3e42bb627b510c3a722a57",
+        "rev": "9c46dc881c2afcb50ac9ae9f1c36b2a4ebba3c8a",
         "type": "github"
       },
       "original": {
@@ -3821,7 +4294,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
-          "nixvim",
+          "tilde-secrets",
+          "tilde",
           "nixpkgs"
         ]
       },
@@ -3856,15 +4330,16 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "nixvim",
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1706473109,
-        "narHash": "sha256-iyuAvpKTsq2u23Cr07RcV5XlfKExrG8gRpF75hf1uVc=",
+        "lastModified": 1726308872,
+        "narHash": "sha256-d4vwO5N4RsLnCY7k5tY9xbdYDWQsY3RDMeUoIa4ms2A=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "d634c3abafa454551f2083b054cd95c3f287be61",
+        "rev": "6c1a461a444e6ccb3f3e42bb627b510c3a722a57",
         "type": "github"
       },
       "original": {
@@ -3886,11 +4361,15 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixvim",
           "nuschtosSearch",
           "flake-utils"
         ],
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -3973,11 +4452,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1790970115,
-        "narHash": "sha256-DkxXzt6xRmyhw94R4sgnjiHX1Z8Pt9aGx9C0jLYctt0=",
+        "lastModified": 1791976318,
+        "narHash": "sha256-w7gcrqJmQ7jBezXvudA5GpZGh7ELzz0j/oolYUuSzT8=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "2e845ac5aeaa3f26e0390e605e55ab2280646901",
+        "rev": "42e40703df50a5357841310209d9023e8c321458",
         "type": "github"
       },
       "original": {
@@ -4001,11 +4480,11 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1787660833,
-        "narHash": "sha256-4R2DeS9btVaawjYmkfA9c1QHYCwg0TM2PjlFOSlKk0Y=",
+        "lastModified": 1790970115,
+        "narHash": "sha256-DkxXzt6xRmyhw94R4sgnjiHX1Z8Pt9aGx9C0jLYctt0=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "60e7fc4eab599ae19f53818784955f2f5aab72ec",
+        "rev": "2e845ac5aeaa3f26e0390e605e55ab2280646901",
         "type": "github"
       },
       "original": {
@@ -4016,7 +4495,6 @@
     },
     "llm-agents_4": {
       "inputs": {
-        "blueprint": "blueprint",
         "bun2nix": "bun2nix_4",
         "flake-parts": "flake-parts_12",
         "nixpkgs": [
@@ -4030,6 +4508,39 @@
         ],
         "systems": "systems_4",
         "treefmt-nix": "treefmt-nix_3"
+      },
+      "locked": {
+        "lastModified": 1787660833,
+        "narHash": "sha256-4R2DeS9btVaawjYmkfA9c1QHYCwg0TM2PjlFOSlKk0Y=",
+        "owner": "numtide",
+        "repo": "llm-agents.nix",
+        "rev": "60e7fc4eab599ae19f53818784955f2f5aab72ec",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "llm-agents.nix",
+        "type": "github"
+      }
+    },
+    "llm-agents_5": {
+      "inputs": {
+        "blueprint": "blueprint",
+        "bun2nix": "bun2nix_5",
+        "flake-parts": "flake-parts_15",
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "nixpkgs"
+        ],
+        "systems": "systems_5",
+        "treefmt-nix": "treefmt-nix_4"
       },
       "locked": {
         "lastModified": 1781071048,
@@ -4050,11 +4561,29 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1792451745,
-        "narHash": "sha256-xqtPZOYtWSFFFj1WjId7wYESGy6Wc9n41Oflf9Lz2m4=",
+        "lastModified": 1793301552,
+        "narHash": "sha256-G5MUp7qRpOJjilsiFYw2Hn2qn90w6hfE8vmF9MEibpw=",
         "owner": "MercuryTechnologies",
         "repo": "llm-gateway",
-        "rev": "9b69eef357cc63a66d85d66baccad75bd79f1291",
+        "rev": "d71e6602b00eea0a516b8666be4b3bb9dbd175d9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "MercuryTechnologies",
+        "repo": "llm-gateway",
+        "type": "github"
+      }
+    },
+    "llm-gateway_2": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_4"
+      },
+      "locked": {
+        "lastModified": 1790981577,
+        "narHash": "sha256-RubY7tqNUQHQR8/Q7hfQnfvVclXiLyU4cAVc+izDGlI=",
+        "owner": "MercuryTechnologies",
+        "repo": "llm-gateway",
+        "rev": "3fd3b31924472eb9785099208e6bee4808a6799a",
         "type": "github"
       },
       "original": {
@@ -4082,6 +4611,8 @@
     "mcp-servers": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4121,6 +4652,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixpkgs"
         ]
       },
@@ -4140,8 +4673,10 @@
     },
     "nix": {
       "inputs": {
-        "flake-compat": "flake-compat_12",
+        "flake-compat": "flake-compat_14",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4215,6 +4750,44 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1704277720,
+        "narHash": "sha256-meAKNgmh3goankLGWqqpw73pm9IvXjEENJloF0coskE=",
+        "owner": "LnL7",
+        "repo": "nix-darwin",
+        "rev": "0dd382b70c351f528561f71a0a7df82c9d2be9a4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "LnL7",
+        "repo": "nix-darwin",
+        "type": "github"
+      }
+    },
+    "nix-darwin_11": {
+      "inputs": {
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixvim",
           "nixpkgs"
         ]
@@ -4233,9 +4806,11 @@
         "type": "github"
       }
     },
-    "nix-darwin_11": {
+    "nix-darwin_12": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4303,6 +4878,32 @@
         ]
       },
       "locked": {
+        "lastModified": 1786845137,
+        "narHash": "sha256-oQFip+v0luP8NIxJzmiW4Wu8bILsbFWom5l0zonl8hQ=",
+        "owner": "nix-darwin",
+        "repo": "nix-darwin",
+        "rev": "4cff07de74b50e64bdd68cd4e722ab5b6b35ee48",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-darwin",
+        "repo": "nix-darwin",
+        "type": "github"
+      }
+    },
+    "nix-darwin_4": {
+      "inputs": {
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
         "lastModified": 1783744694,
         "narHash": "sha256-2cp6N3rrwnGYLTx9l6N+NI+kwrCWxvJUbj5WJhvB29A=",
         "owner": "nix-darwin",
@@ -4317,9 +4918,11 @@
         "type": "github"
       }
     },
-    "nix-darwin_4": {
+    "nix-darwin_5": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4344,9 +4947,11 @@
         "type": "github"
       }
     },
-    "nix-darwin_5": {
+    "nix-darwin_6": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4372,9 +4977,11 @@
         "type": "github"
       }
     },
-    "nix-darwin_6": {
+    "nix-darwin_7": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4402,9 +5009,11 @@
         "type": "github"
       }
     },
-    "nix-darwin_7": {
+    "nix-darwin_8": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4434,9 +5043,11 @@
         "type": "github"
       }
     },
-    "nix-darwin_8": {
+    "nix-darwin_9": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4467,43 +5078,11 @@
         "type": "github"
       }
     },
-    "nix-darwin_9": {
-      "inputs": {
-        "nixpkgs": [
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1704277720,
-        "narHash": "sha256-meAKNgmh3goankLGWqqpw73pm9IvXjEENJloF0coskE=",
-        "owner": "LnL7",
-        "repo": "nix-darwin",
-        "rev": "0dd382b70c351f528561f71a0a7df82c9d2be9a4",
-        "type": "github"
-      },
-      "original": {
-        "owner": "LnL7",
-        "repo": "nix-darwin",
-        "type": "github"
-      }
-    },
     "nix-github-actions": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4556,6 +5135,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "cachix",
           "devenv",
@@ -4592,12 +5173,16 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "cachix",
           "devenv",
           "flake-compat"
         ],
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4647,12 +5232,14 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "flake-compat"
         ],
-        "flake-parts": "flake-parts_18",
+        "flake-parts": "flake-parts_21",
         "libgit2": "libgit2",
-        "nixpkgs": "nixpkgs_9",
+        "nixpkgs": "nixpkgs_11",
         "nixpkgs-23-11": "nixpkgs-23-11",
         "nixpkgs-regression": "nixpkgs-regression_3",
         "pre-commit-hooks": "pre-commit-hooks"
@@ -4674,8 +5261,10 @@
     },
     "nix_4": {
       "inputs": {
-        "flake-compat": "flake-compat_16",
+        "flake-compat": "flake-compat_18",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4714,8 +5303,10 @@
     },
     "nix_5": {
       "inputs": {
-        "flake-compat": "flake-compat_20",
+        "flake-compat": "flake-compat_22",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4770,6 +5361,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "nixpkgs"
         ],
@@ -4795,6 +5388,8 @@
         "flake-utils": "flake-utils_5",
         "nixago-exts": "nixago-exts",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4841,6 +5436,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixago",
           "nixpkgs"
         ]
@@ -4864,6 +5461,8 @@
         "flake-utils": "flake-utils_8",
         "nixago": "nixago_3",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4915,6 +5514,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixago",
           "nixpkgs"
         ]
@@ -4938,6 +5539,8 @@
         "flake-utils": "flake-utils_18",
         "nixago": "nixago_6",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -4989,6 +5592,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixago",
           "nixago-exts",
           "nixpkgs"
@@ -5013,6 +5618,8 @@
       "inputs": {
         "flake-utils": "flake-utils_9",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -5065,6 +5672,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixpkgs"
         ]
       },
@@ -5087,6 +5696,8 @@
         "flake-utils": "flake-utils_17",
         "nixago-exts": "nixago-exts_4",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -5125,6 +5736,8 @@
       "inputs": {
         "flake-utils": "flake-utils_19",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -5210,6 +5823,24 @@
     "nixpkgs-lib_10": {
       "locked": {
         "dir": "lib",
+        "lastModified": 1711703276,
+        "narHash": "sha256-iMUFArF0WCatKK6RzfUJknjem0H9m4KgorO/p3Dopkk=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "d8fe5e6c92d0d190646fb9f1056741a229980089",
+        "type": "github"
+      },
+      "original": {
+        "dir": "lib",
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib_11": {
+      "locked": {
+        "dir": "lib",
         "lastModified": 1706550542,
         "narHash": "sha256-UcsnCG6wx++23yeER4Hg18CXWbgNpqNXcHIo5/1Y+hc=",
         "owner": "NixOS",
@@ -5225,7 +5856,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-lib_11": {
+    "nixpkgs-lib_12": {
       "locked": {
         "dir": "lib",
         "lastModified": 1701253981,
@@ -5243,7 +5874,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-lib_12": {
+    "nixpkgs-lib_13": {
       "locked": {
         "dir": "lib",
         "lastModified": 1711703276,
@@ -5261,7 +5892,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-lib_13": {
+    "nixpkgs-lib_14": {
       "locked": {
         "dir": "lib",
         "lastModified": 1706550542,
@@ -5279,7 +5910,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-lib_14": {
+    "nixpkgs-lib_15": {
       "locked": {
         "dir": "lib",
         "lastModified": 1701253981,
@@ -5314,6 +5945,21 @@
     },
     "nixpkgs-lib_3": {
       "locked": {
+        "lastModified": 1790477367,
+        "narHash": "sha256-oujbxmVKDhci2E4EM3KyAbRUgp5/IsCoiA/LfEF7OOk=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "f7cd230690d9fc982d06129f9189b101fddcfa3b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib_4": {
+      "locked": {
         "lastModified": 1785031560,
         "narHash": "sha256-OmshNvn2vupOFpYinLUu+1Dnpu4n7Q5N3ggGVNHpkUI=",
         "owner": "nix-community",
@@ -5327,7 +5973,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-lib_4": {
+    "nixpkgs-lib_5": {
       "locked": {
         "lastModified": 1777168982,
         "narHash": "sha256-GOkGPcboWE9BmGCRMLX3worL4EMnsnG8MyKmXNeYuhQ=",
@@ -5342,7 +5988,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-lib_5": {
+    "nixpkgs-lib_6": {
       "locked": {
         "lastModified": 1774748309,
         "narHash": "sha256-+U7gF3qxzwD5TZuANzZPeJTZRHS29OFQgkQ2kiTJBIQ=",
@@ -5357,7 +6003,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-lib_6": {
+    "nixpkgs-lib_7": {
       "locked": {
         "lastModified": 1743296961,
         "narHash": "sha256-b1EdN3cULCqtorQ4QeWgLMrd5ZGOjLSLemfa00heasc=",
@@ -5372,7 +6018,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-lib_7": {
+    "nixpkgs-lib_8": {
       "locked": {
         "dir": "lib",
         "lastModified": 1711703276,
@@ -5390,7 +6036,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-lib_8": {
+    "nixpkgs-lib_9": {
       "locked": {
         "lastModified": 1725233747,
         "narHash": "sha256-Ss8QWLXdr2JCBPcYChJhz4xJm+h/xjl4G0c0XlP6a74=",
@@ -5400,24 +6046,6 @@
       "original": {
         "type": "tarball",
         "url": "https://github.com/NixOS/nixpkgs/archive/356624c12086a18f2ea2825fed34523d60ccc4e3.tar.gz"
-      }
-    },
-    "nixpkgs-lib_9": {
-      "locked": {
-        "dir": "lib",
-        "lastModified": 1711703276,
-        "narHash": "sha256-iMUFArF0WCatKK6RzfUJknjem0H9m4KgorO/p3Dopkk=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "d8fe5e6c92d0d190646fb9f1056741a229980089",
-        "type": "github"
-      },
-      "original": {
-        "dir": "lib",
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
       }
     },
     "nixpkgs-master": {
@@ -5452,6 +6080,21 @@
     },
     "nixpkgs-master_3": {
       "locked": {
+        "lastModified": 1790970209,
+        "narHash": "sha256-QvrOcXKssR9iuhNVSgdVWu14uIl4mmNp97WACQXqyIA=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "ce8ade372643e42c7d44c8ba0436b5ef02a9dc50",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-master_4": {
+      "locked": {
         "lastModified": 1787670526,
         "narHash": "sha256-ewvTn0x8EcsrLqpJMQlMx9FoZmY7hdwLk9eT7D/ekYA=",
         "owner": "nixos",
@@ -5465,7 +6108,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-master_4": {
+    "nixpkgs-master_5": {
       "locked": {
         "lastModified": 1781112464,
         "narHash": "sha256-Lsms0DlImOrUYnLFTvttYwyTAVtIOJBs+Dg6hdLEnAM=",
@@ -5480,7 +6123,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-master_5": {
+    "nixpkgs-master_6": {
       "locked": {
         "lastModified": 1775939394,
         "narHash": "sha256-WJyQHoFLIHjki8bL9uR3tEP8ANmKFudsOX0/PsHpfDE=",
@@ -5609,6 +6252,22 @@
     },
     "nixpkgs-stable_10": {
       "locked": {
+        "lastModified": 1704874635,
+        "narHash": "sha256-YWuCrtsty5vVZvu+7BchAxmcYzTMfolSPP5io8+WYCg=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "3dc440faeee9e889fe2d1b4d25ad0f430d449356",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-23.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-stable_11": {
+      "locked": {
         "lastModified": 1685801374,
         "narHash": "sha256-otaSUoFEMM+LjBI1XL/xGB5ao6IwnZOXc47qhIgJe8U=",
         "owner": "NixOS",
@@ -5623,7 +6282,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-stable_11": {
+    "nixpkgs-stable_12": {
       "locked": {
         "lastModified": 1685801374,
         "narHash": "sha256-otaSUoFEMM+LjBI1XL/xGB5ao6IwnZOXc47qhIgJe8U=",
@@ -5657,6 +6316,22 @@
     },
     "nixpkgs-stable_3": {
       "locked": {
+        "lastModified": 1790920529,
+        "narHash": "sha256-nQyFkMR78WP6PiXKkDW2SjqzLf/spQqjRuxRGSbcV8k=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "774debe7a0d1b496e35677ad955a1011c6ff74f3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-stable_4": {
+      "locked": {
         "lastModified": 1787525875,
         "narHash": "sha256-sKbMlkDCBVmAjUVT94LwhVtET/YEMtZaFdn5UduWxz8=",
         "owner": "NixOS",
@@ -5671,7 +6346,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-stable_4": {
+    "nixpkgs-stable_5": {
       "locked": {
         "lastModified": 1780902259,
         "narHash": "sha256-q8yYEC5f1mFlQO9RGna4LTc9QrcvWunX6FYp83munkQ=",
@@ -5687,7 +6362,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-stable_5": {
+    "nixpkgs-stable_6": {
       "locked": {
         "lastModified": 1775811116,
         "narHash": "sha256-t+HZK42pB6N+i5RGbuy7Xluez/VvWbembBdvzsc23Ss=",
@@ -5703,7 +6378,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-stable_6": {
+    "nixpkgs-stable_7": {
       "locked": {
         "lastModified": 1724316499,
         "narHash": "sha256-Qb9MhKBUTCfWg/wqqaxt89Xfi6qTD3XpTzQ9eXi3JmE=",
@@ -5719,7 +6394,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-stable_7": {
+    "nixpkgs-stable_8": {
       "locked": {
         "lastModified": 1720386169,
         "narHash": "sha256-NGKVY4PjzwAa4upkGtAMz1npHGoRzWotlSnVlqI40mo=",
@@ -5731,22 +6406,6 @@
       "original": {
         "owner": "NixOS",
         "ref": "nixos-24.05",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs-stable_8": {
-      "locked": {
-        "lastModified": 1704874635,
-        "narHash": "sha256-YWuCrtsty5vVZvu+7BchAxmcYzTMfolSPP5io8+WYCg=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "3dc440faeee9e889fe2d1b4d25ad0f430d449356",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixos-23.11",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -5801,6 +6460,38 @@
     },
     "nixpkgs_10": {
       "locked": {
+        "lastModified": 1692808169,
+        "narHash": "sha256-x9Opq06rIiwdwGeK2Ykj69dNc2IvUH1fY55Wm7atwrE=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "9201b5ff357e781bf014d0330d18555695df7ba8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_11": {
+      "locked": {
+        "lastModified": 1717432640,
+        "narHash": "sha256-+f9c4/ZX5MWDOuB1rKoWj+lBNm0z0rs4CK47HBLxy1o=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "88269ab3044128b7c2f4c7d68448b2fb50456870",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "release-24.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_12": {
+      "locked": {
         "lastModified": 1716977621,
         "narHash": "sha256-Q1UQzYcMJH4RscmpTkjlgqQDX5yi1tZL0O345Ri6vXQ=",
         "owner": "cachix",
@@ -5815,7 +6506,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_11": {
+    "nixpkgs_13": {
       "locked": {
         "lastModified": 1726206720,
         "narHash": "sha256-tI7141IHDABMNgz4iXDo8agCp0SeTLbaIZ2DRndwcmk=",
@@ -5831,7 +6522,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_12": {
+    "nixpkgs_14": {
       "locked": {
         "lastModified": 1692808169,
         "narHash": "sha256-x9Opq06rIiwdwGeK2Ykj69dNc2IvUH1fY55Wm7atwrE=",
@@ -5847,7 +6538,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_13": {
+    "nixpkgs_15": {
       "locked": {
         "lastModified": 1706683685,
         "narHash": "sha256-FtPPshEpxH/ewBOsdKBNhlsL2MLEFv1hEnQ19f/bFsQ=",
@@ -5863,7 +6554,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_14": {
+    "nixpkgs_16": {
       "locked": {
         "lastModified": 1704008649,
         "narHash": "sha256-rGPSWjXTXTurQN9beuHdyJhB8O761w1Zc5BqSSmHvoM=",
@@ -5881,11 +6572,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1787498568,
-        "narHash": "sha256-9i/VTdusq/+NM/tz+J1Re+ojkMB8MBf0QshnYfzHz30=",
+        "lastModified": 1792502884,
+        "narHash": "sha256-IoNisKcGbUjdd45qCqywGMCYmZ5EnkxezvLII0FWwNA=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "56c02bc00adcf003215cc4bd996d6efaf4cff188",
+        "rev": "02c087f3fe673c9e317f206a627cb6b910336dbe",
         "type": "github"
       },
       "original": {
@@ -5913,6 +6604,38 @@
     },
     "nixpkgs_4": {
       "locked": {
+        "lastModified": 1787498568,
+        "narHash": "sha256-9i/VTdusq/+NM/tz+J1Re+ojkMB8MBf0QshnYfzHz30=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "56c02bc00adcf003215cc4bd996d6efaf4cff188",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_5": {
+      "locked": {
+        "lastModified": 1790769526,
+        "narHash": "sha256-5AIVFLRcx8YAwbFTVPTs7YhwJH7JyHfAQsvXmpovcXI=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "c9fe7d12cd78d1adcd12dd15e24432dde5b155a0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_6": {
+      "locked": {
         "lastModified": 1787626384,
         "narHash": "sha256-2YdJsk8iydhQVgz12pmfWFVtUBEv2Zak6TdgoaDi/+Y=",
         "owner": "nixos",
@@ -5927,7 +6650,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_5": {
+    "nixpkgs_7": {
       "locked": {
         "lastModified": 1781088061,
         "narHash": "sha256-ccyIWjP94eLTyvzTNXH91iXGd+AfGseTQtXAirxlogk=",
@@ -5943,7 +6666,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_6": {
+    "nixpkgs_8": {
       "locked": {
         "lastModified": 1775823930,
         "narHash": "sha256-ALT447J7FcxP/97J01A/gp/hgdO5lXRsm+zLMt+gIjc=",
@@ -5959,7 +6682,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_7": {
+    "nixpkgs_9": {
       "locked": {
         "lastModified": 1745377448,
         "narHash": "sha256-jhZDfXVKdD7TSEGgzFJQvEEZ2K65UMiqW5YJ2aIqxMA=",
@@ -5975,42 +6698,12 @@
         "type": "github"
       }
     },
-    "nixpkgs_8": {
-      "locked": {
-        "lastModified": 1692808169,
-        "narHash": "sha256-x9Opq06rIiwdwGeK2Ykj69dNc2IvUH1fY55Wm7atwrE=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "9201b5ff357e781bf014d0330d18555695df7ba8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixpkgs-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_9": {
-      "locked": {
-        "lastModified": 1717432640,
-        "narHash": "sha256-+f9c4/ZX5MWDOuB1rKoWj+lBNm0z0rs4CK47HBLxy1o=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "88269ab3044128b7c2f4c7d68448b2fb50456870",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "release-24.05",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nixvim": {
       "inputs": {
-        "flake-parts": "flake-parts_15",
+        "flake-parts": "flake-parts_18",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6042,12 +6735,14 @@
     "nixvim_2": {
       "inputs": {
         "devshell": "devshell",
-        "flake-compat": "flake-compat_15",
-        "flake-parts": "flake-parts_20",
-        "git-hooks": "git-hooks_5",
-        "home-manager": "home-manager_8",
-        "nix-darwin": "nix-darwin_8",
+        "flake-compat": "flake-compat_17",
+        "flake-parts": "flake-parts_23",
+        "git-hooks": "git-hooks_6",
+        "home-manager": "home-manager_9",
+        "nix-darwin": "nix-darwin_9",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6063,7 +6758,7 @@
           "nixpkgs"
         ],
         "nuschtosSearch": "nuschtosSearch_2",
-        "treefmt-nix": "treefmt-nix_4"
+        "treefmt-nix": "treefmt-nix_5"
       },
       "locked": {
         "lastModified": 1726335481,
@@ -6081,10 +6776,12 @@
     },
     "nixvim_3": {
       "inputs": {
-        "flake-parts": "flake-parts_24",
-        "home-manager": "home-manager_10",
-        "nix-darwin": "nix-darwin_10",
+        "flake-parts": "flake-parts_27",
+        "home-manager": "home-manager_11",
+        "nix-darwin": "nix-darwin_11",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6137,6 +6834,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixpkgs"
         ],
         "pre-commit-hooks": "pre-commit-hooks_7"
@@ -6160,6 +6859,8 @@
         "flake-utils": "flake-utils_2",
         "ixx": "ixx",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6204,6 +6905,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixvim",
           "nixpkgs"
         ]
@@ -6227,6 +6930,8 @@
         "flake-utils": "flake-utils_3",
         "nix-github-actions": "nix-github-actions",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6280,6 +6985,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "cachix",
           "devenv",
@@ -6315,6 +7022,45 @@
         "ref": "refs/heads/main",
         "rev": "1db7f3f8af03b46a9f75ec5e317f1502ff55ac41",
         "revCount": 8,
+        "type": "git",
+        "url": "ssh://git@github.com/ethnt/pragmatapro"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/ethnt/pragmatapro"
+      }
+    },
+    "pragmatapro_10": {
+      "inputs": {
+        "flake-utils": "flake-utils_25",
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1704251915,
+        "narHash": "sha256-rWOsw9ft68PFvT+OkZLi3V4fTGozU3Xfm5EjyR38vNQ=",
+        "ref": "refs/heads/master",
+        "rev": "231f8b1296ea99ce2820f3f38fbcd03ee107e94b",
+        "revCount": 2,
         "type": "git",
         "url": "ssh://git@github.com/ethnt/pragmatapro"
       },
@@ -6457,7 +7203,19 @@
     },
     "pragmatapro_6": {
       "inputs": {
-        "flake-parts": "flake-parts_16",
+        "flake-parts": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "flake-parts"
+        ],
         "nixpkgs": [
           "tilde-secrets",
           "tilde",
@@ -6473,11 +7231,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1712076059,
-        "narHash": "sha256-+WlE3OfA9X9qlfjfJXO2X/gZorUPdLLia6RBXvLl6KA=",
-        "ref": "refs/heads/master",
-        "rev": "a7badc46e86caf62421c2482f08a5ad3611858eb",
-        "revCount": 4,
+        "lastModified": 1770390347,
+        "narHash": "sha256-dnyMJFJpqtz9TxPg7mLXTElBg+p03AINH+C3lJqQOyE=",
+        "ref": "refs/heads/main",
+        "rev": "5088b36337b58d0be52f7ef10ce82de6be4bf048",
+        "revCount": 6,
         "type": "git",
         "url": "ssh://git@github.com/ethnt/pragmatapro"
       },
@@ -6488,7 +7246,7 @@
     },
     "pragmatapro_7": {
       "inputs": {
-        "flake-parts": "flake-parts_21",
+        "flake-parts": "flake-parts_19",
         "nixpkgs": [
           "tilde-secrets",
           "tilde",
@@ -6521,7 +7279,7 @@
     },
     "pragmatapro_8": {
       "inputs": {
-        "flake-parts": "flake-parts_25",
+        "flake-parts": "flake-parts_24",
         "nixpkgs": [
           "tilde-secrets",
           "tilde",
@@ -6556,7 +7314,7 @@
     },
     "pragmatapro_9": {
       "inputs": {
-        "flake-utils": "flake-utils_25",
+        "flake-parts": "flake-parts_28",
         "nixpkgs": [
           "tilde-secrets",
           "tilde",
@@ -6578,11 +7336,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1704251915,
-        "narHash": "sha256-rWOsw9ft68PFvT+OkZLi3V4fTGozU3Xfm5EjyR38vNQ=",
+        "lastModified": 1712076059,
+        "narHash": "sha256-+WlE3OfA9X9qlfjfJXO2X/gZorUPdLLia6RBXvLl6KA=",
         "ref": "refs/heads/master",
-        "rev": "231f8b1296ea99ce2820f3f38fbcd03ee107e94b",
-        "revCount": 2,
+        "rev": "a7badc46e86caf62421c2482f08a5ad3611858eb",
+        "revCount": 4,
         "type": "git",
         "url": "ssh://git@github.com/ethnt/pragmatapro"
       },
@@ -6594,6 +7352,8 @@
     "pre-commit-hooks": {
       "inputs": {
         "flake-compat": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6623,10 +7383,14 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "nix"
         ],
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6644,6 +7408,8 @@
           "nixpkgs"
         ],
         "nixpkgs-stable": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6690,11 +7456,15 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "flake-compat"
         ],
-        "gitignore": "gitignore_5",
+        "gitignore": "gitignore_6",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6710,7 +7480,7 @@
           "devenv",
           "nixpkgs"
         ],
-        "nixpkgs-stable": "nixpkgs-stable_7"
+        "nixpkgs-stable": "nixpkgs-stable_8"
       },
       "locked": {
         "lastModified": 1725513492,
@@ -6728,10 +7498,12 @@
     },
     "pre-commit-hooks_3": {
       "inputs": {
-        "flake-compat": "flake-compat_18",
+        "flake-compat": "flake-compat_20",
         "flake-utils": "flake-utils_13",
-        "gitignore": "gitignore_7",
+        "gitignore": "gitignore_8",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6750,7 +7522,7 @@
           "cachix",
           "nixpkgs"
         ],
-        "nixpkgs-stable": "nixpkgs-stable_8"
+        "nixpkgs-stable": "nixpkgs-stable_9"
       },
       "locked": {
         "lastModified": 1708018599,
@@ -6783,12 +7555,16 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "flake-compat"
         ],
         "flake-utils": "flake-utils_14",
-        "gitignore": "gitignore_8",
+        "gitignore": "gitignore_9",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6806,7 +7582,7 @@
           "devenv",
           "nixpkgs"
         ],
-        "nixpkgs-stable": "nixpkgs-stable_9"
+        "nixpkgs-stable": "nixpkgs-stable_10"
       },
       "locked": {
         "lastModified": 1708018599,
@@ -6824,10 +7600,12 @@
     },
     "pre-commit-hooks_5": {
       "inputs": {
-        "flake-compat": "flake-compat_21",
+        "flake-compat": "flake-compat_23",
         "flake-utils": "flake-utils_20",
-        "gitignore": "gitignore_9",
+        "gitignore": "gitignore_10",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6846,6 +7624,8 @@
           "nixpkgs"
         ],
         "nixpkgs-stable": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6897,12 +7677,16 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "devenv",
           "flake-compat"
         ],
         "flake-utils": "flake-utils_22",
-        "gitignore": "gitignore_10",
+        "gitignore": "gitignore_11",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6922,7 +7706,7 @@
           "devenv",
           "nixpkgs"
         ],
-        "nixpkgs-stable": "nixpkgs-stable_10"
+        "nixpkgs-stable": "nixpkgs-stable_11"
       },
       "locked": {
         "lastModified": 1688056373,
@@ -6940,10 +7724,12 @@
     },
     "pre-commit-hooks_7": {
       "inputs": {
-        "flake-compat": "flake-compat_23",
+        "flake-compat": "flake-compat_25",
         "flake-utils": "flake-utils_24",
-        "gitignore": "gitignore_11",
+        "gitignore": "gitignore_12",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -6963,7 +7749,7 @@
           "nixvim",
           "nixpkgs"
         ],
-        "nixpkgs-stable": "nixpkgs-stable_11"
+        "nixpkgs-stable": "nixpkgs-stable_12"
       },
       "locked": {
         "lastModified": 1703426812,
@@ -6979,13 +7765,32 @@
         "type": "github"
       }
     },
+    "rex": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796314905,
+        "narHash": "sha256-XsMHbwTwIsvGv53ffvOh1uXjt6u3FiDJWQxrCCQEXO0=",
+        "type": "tarball",
+        "url": "https://pkgs.superlogical.com/rex/nix/stable/1.0.1.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://pkgs.superlogical.com/rex/nix/stable.tar.gz"
+      }
+    },
     "rippkgs": {
       "inputs": {
         "crane": "crane_2",
         "devshell": "devshell_2",
         "fenix": "fenix",
-        "flake-parts": "flake-parts_22",
+        "flake-parts": "flake-parts_25",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -7020,8 +7825,10 @@
         "crane": "crane_3",
         "devshell": "devshell_3",
         "fenix": "fenix_2",
-        "flake-parts": "flake-parts_26",
+        "flake-parts": "flake-parts_29",
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -7067,9 +7874,10 @@
         "nixpkgs": "nixpkgs",
         "nixpkgs-master": "nixpkgs-master",
         "pragmatapro": "pragmatapro",
+        "rex": "rex",
         "sops-nix": "sops-nix",
         "tilde-secrets": "tilde-secrets",
-        "treefmt": "treefmt_9",
+        "treefmt": "treefmt_10",
         "zjstatus": "zjstatus"
       }
     },
@@ -7181,6 +7989,32 @@
         ]
       },
       "locked": {
+        "lastModified": 1790498116,
+        "narHash": "sha256-rs9meAYxW3zzrh43yaW7htrqCD+X9+pupDPHN86fumI=",
+        "owner": "Mic92",
+        "repo": "sops-nix",
+        "rev": "5efb5a6f4f5ab192817d28557dd4d650fa14d866",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Mic92",
+        "repo": "sops-nix",
+        "type": "github"
+      }
+    },
+    "sops-nix_4": {
+      "inputs": {
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
         "lastModified": 1786629091,
         "narHash": "sha256-gkig4nPi1CWc4Z50GBsjE4ygSE7hMpl/TwID2an2Cck=",
         "owner": "Mic92",
@@ -7194,9 +8028,11 @@
         "type": "github"
       }
     },
-    "sops-nix_4": {
+    "sops-nix_5": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -7220,9 +8056,11 @@
         "type": "github"
       }
     },
-    "sops-nix_5": {
+    "sops-nix_6": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -7415,6 +8253,21 @@
     },
     "systems_2": {
       "locked": {
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "systems_20": {
+      "locked": {
         "lastModified": 1681028828,
         "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
         "owner": "nix-systems",
@@ -7549,14 +8402,14 @@
         "pragmatapro": "pragmatapro_2",
         "sops-nix": "sops-nix_2",
         "tilde-secrets": "tilde-secrets_2",
-        "treefmt": "treefmt_8"
+        "treefmt": "treefmt_9"
       },
       "locked": {
-        "lastModified": 1791207517,
-        "narHash": "sha256-E7OeFuLjMnbzevSAThwfLzMwPGV+e2hcRDw2NeAjQHY=",
+        "lastModified": 1792789356,
+        "narHash": "sha256-0VUZCnAjdAvTl/t3v/IoJ3wTiqhcPaHRob2ROZIRsZI=",
         "owner": "ethnt",
         "repo": "tilde",
-        "rev": "fddfdfef1d6df5fc9d106a8fef611f8a46accb26",
+        "rev": "b5c7acab61f1198537161c0303fa42f606191835",
         "type": "github"
       },
       "original": {
@@ -7611,11 +8464,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792504011,
-        "narHash": "sha256-ElUoLiPeIv20ZC3IKDylWNgIIIBeK592f/Xkuip40o8=",
+        "lastModified": 1796422057,
+        "narHash": "sha256-ZsXVVE5aPiBpFdZcXqX9u6CdlDuXZehvEj9WAb/HBtw=",
         "ref": "refs/heads/main",
-        "rev": "dbd408acbfe26236d07233fe9ad3ba2727c3987e",
-        "revCount": 46,
+        "rev": "bb0b1e3ba3310d0d1af4277b0e3fd81e41f50560",
+        "revCount": 47,
         "type": "git",
         "url": "ssh://git@github.com/ethnt/tilde-secrets"
       },
@@ -7654,6 +8507,7 @@
           "tilde",
           "home-manager"
         ],
+        "llm-gateway": "llm-gateway_2",
         "nix-darwin": [
           "tilde-secrets",
           "tilde",
@@ -7685,11 +8539,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1788192144,
-        "narHash": "sha256-SylvVTDlEW67lB6b0bSzBQ1IzwVZkE6p5/s4pdz8gbw=",
+        "lastModified": 1791991772,
+        "narHash": "sha256-VWXUoDzyRdUSs9WuT3lKK+tdAQr4bPTOdyVzluh/g1k=",
         "ref": "refs/heads/main",
-        "rev": "754944f34e483072b4ed3d53dd7252cd709ed062",
-        "revCount": 43,
+        "rev": "447a237107ea4c67343c799ddc0a9802d245407d",
+        "revCount": 45,
         "type": "git",
         "url": "ssh://git@github.com/ethnt/tilde-secrets"
       },
@@ -7775,11 +8629,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1782133343,
-        "narHash": "sha256-e2lZKIfZLk/nX1m24BEl3K7DRXp4icQMJ+J/VBVohiE=",
+        "lastModified": 1788192144,
+        "narHash": "sha256-SylvVTDlEW67lB6b0bSzBQ1IzwVZkE6p5/s4pdz8gbw=",
         "ref": "refs/heads/main",
-        "rev": "38538767e6762682a2c9b21c9482bc6fbcff96d1",
-        "revCount": 41,
+        "rev": "754944f34e483072b4ed3d53dd7252cd709ed062",
+        "revCount": 43,
         "type": "git",
         "url": "ssh://git@github.com/ethnt/tilde-secrets"
       },
@@ -7881,11 +8735,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1778871536,
-        "narHash": "sha256-okdnQnHnUs58jm+Ddjxv0r9XtLASJD6RvVeEJJztL+s=",
+        "lastModified": 1782133343,
+        "narHash": "sha256-e2lZKIfZLk/nX1m24BEl3K7DRXp4icQMJ+J/VBVohiE=",
         "ref": "refs/heads/main",
-        "rev": "04cd501479db9c5579f5308db11bd2e5c36835c1",
-        "revCount": 40,
+        "rev": "38538767e6762682a2c9b21c9482bc6fbcff96d1",
+        "revCount": 41,
         "type": "git",
         "url": "ssh://git@github.com/ethnt/tilde-secrets"
       },
@@ -7935,6 +8789,32 @@
           "tilde",
           "haumea"
         ],
+        "home-manager": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "home-manager"
+        ],
+        "nix-darwin": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "nix-darwin"
+        ],
         "nixpkgs": [
           "tilde-secrets",
           "tilde",
@@ -7947,6 +8827,19 @@
           "tilde-secrets",
           "tilde",
           "nixpkgs"
+        ],
+        "sops-nix": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "sops-nix"
         ],
         "tilde": "tilde_5",
         "treefmt": [
@@ -7964,11 +8857,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1775941241,
-        "narHash": "sha256-uj9pd6tBOZU9u4sCLXQ4CBkoh4Qi/hKO474Cc0g9pBM=",
+        "lastModified": 1778871536,
+        "narHash": "sha256-okdnQnHnUs58jm+Ddjxv0r9XtLASJD6RvVeEJJztL+s=",
         "ref": "refs/heads/main",
-        "rev": "4baf7b5a310a8b478288ffbf31f2d9c23d6839f3",
-        "revCount": 36,
+        "rev": "04cd501479db9c5579f5308db11bd2e5c36835c1",
+        "revCount": 40,
         "type": "git",
         "url": "ssh://git@github.com/ethnt/tilde-secrets"
       },
@@ -7979,21 +8872,6 @@
     },
     "tilde-secrets_6": {
       "inputs": {
-        "devenv": [
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "tilde-secrets",
-          "tilde",
-          "devenv"
-        ],
         "flake-parts": [
           "tilde-secrets",
           "tilde",
@@ -8072,11 +8950,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1726714876,
-        "narHash": "sha256-gMPPHEvCsaUYLBRwrSviZgwUcD6NJ+NaHcWBpII1CME=",
+        "lastModified": 1775941241,
+        "narHash": "sha256-uj9pd6tBOZU9u4sCLXQ4CBkoh4Qi/hKO474Cc0g9pBM=",
         "ref": "refs/heads/main",
-        "rev": "7ac9cf6cd3ad3604d6e7a93605e96a0bafada024",
-        "revCount": 9,
+        "rev": "4baf7b5a310a8b478288ffbf31f2d9c23d6839f3",
+        "revCount": 36,
         "type": "git",
         "url": "ssh://git@github.com/ethnt/tilde-secrets"
       },
@@ -8192,11 +9070,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1716992509,
-        "narHash": "sha256-2mUp8fcV+sa6PvGCz+dZ9VsnIgBWw/CcI3lBKuzthBw=",
+        "lastModified": 1726714876,
+        "narHash": "sha256-gMPPHEvCsaUYLBRwrSviZgwUcD6NJ+NaHcWBpII1CME=",
         "ref": "refs/heads/main",
-        "rev": "ce64e0499d736ff9244f6b59eee7d206a48f6e10",
-        "revCount": 6,
+        "rev": "7ac9cf6cd3ad3604d6e7a93605e96a0bafada024",
+        "revCount": 9,
         "type": "git",
         "url": "ssh://git@github.com/ethnt/tilde-secrets"
       },
@@ -8207,6 +9085,25 @@
     },
     "tilde-secrets_8": {
       "inputs": {
+        "devenv": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "devenv"
+        ],
         "flake-parts": [
           "tilde-secrets",
           "tilde",
@@ -8225,6 +9122,25 @@
           "tilde-secrets",
           "tilde",
           "flake-parts"
+        ],
+        "flake-root": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "flake-root"
         ],
         "haumea": [
           "tilde-secrets",
@@ -8264,7 +9180,107 @@
           "tilde",
           "nixpkgs"
         ],
-        "tilde": "tilde_8"
+        "tilde": "tilde_8",
+        "treefmt": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "treefmt"
+        ]
+      },
+      "locked": {
+        "lastModified": 1716992509,
+        "narHash": "sha256-2mUp8fcV+sa6PvGCz+dZ9VsnIgBWw/CcI3lBKuzthBw=",
+        "ref": "refs/heads/main",
+        "rev": "ce64e0499d736ff9244f6b59eee7d206a48f6e10",
+        "revCount": 6,
+        "type": "git",
+        "url": "ssh://git@github.com/ethnt/tilde-secrets"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/ethnt/tilde-secrets"
+      }
+    },
+    "tilde-secrets_9": {
+      "inputs": {
+        "flake-parts": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "flake-parts"
+        ],
+        "haumea": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "haumea"
+        ],
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "nixpkgs"
+        ],
+        "tilde": "tilde_9"
       },
       "locked": {
         "lastModified": 1705512057,
@@ -8291,20 +9307,19 @@
         "home-manager": "home-manager_3",
         "llm-agents": "llm-agents_3",
         "nix-darwin": "nix-darwin_3",
-        "nixpkgs": "nixpkgs_4",
+        "nixpkgs": "nixpkgs_5",
         "nixpkgs-master": "nixpkgs-master_3",
-        "nixpkgs-unstable": "nixpkgs-unstable",
         "pragmatapro": "pragmatapro_3",
         "sops-nix": "sops-nix_3",
         "tilde-secrets": "tilde-secrets_3",
-        "treefmt": "treefmt_7"
+        "treefmt": "treefmt_8"
       },
       "locked": {
-        "lastModified": 1787837454,
-        "narHash": "sha256-uxYIS8WR7q5MB1ywxMQoxKBPpa8+E70Lb6EQwd9PBVk=",
+        "lastModified": 1791207517,
+        "narHash": "sha256-E7OeFuLjMnbzevSAThwfLzMwPGV+e2hcRDw2NeAjQHY=",
         "owner": "ethnt",
         "repo": "tilde",
-        "rev": "2d5bfe3ff874d31f5eb55ff4e832f5ff3f09a1be",
+        "rev": "fddfdfef1d6df5fc9d106a8fef611f8a46accb26",
         "type": "github"
       },
       "original": {
@@ -8324,12 +9339,45 @@
         "home-manager": "home-manager_4",
         "llm-agents": "llm-agents_4",
         "nix-darwin": "nix-darwin_4",
-        "nixpkgs": "nixpkgs_5",
+        "nixpkgs": "nixpkgs_6",
         "nixpkgs-master": "nixpkgs-master_4",
-        "nixpkgs-unstable": "nixpkgs-unstable_2",
+        "nixpkgs-unstable": "nixpkgs-unstable",
         "pragmatapro": "pragmatapro_4",
         "sops-nix": "sops-nix_4",
         "tilde-secrets": "tilde-secrets_4",
+        "treefmt": "treefmt_7"
+      },
+      "locked": {
+        "lastModified": 1787837454,
+        "narHash": "sha256-uxYIS8WR7q5MB1ywxMQoxKBPpa8+E70Lb6EQwd9PBVk=",
+        "owner": "ethnt",
+        "repo": "tilde",
+        "rev": "2d5bfe3ff874d31f5eb55ff4e832f5ff3f09a1be",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ethnt",
+        "repo": "tilde",
+        "type": "github"
+      }
+    },
+    "tilde_4": {
+      "inputs": {
+        "actions-nix": "actions-nix_5",
+        "emacs-overlay": "emacs-overlay_5",
+        "flake-compat": "flake-compat_10",
+        "flake-parts": "flake-parts_14",
+        "flake-root": "flake-root_5",
+        "haumea": "haumea_5",
+        "home-manager": "home-manager_5",
+        "llm-agents": "llm-agents_5",
+        "nix-darwin": "nix-darwin_5",
+        "nixpkgs": "nixpkgs_7",
+        "nixpkgs-master": "nixpkgs-master_5",
+        "nixpkgs-unstable": "nixpkgs-unstable_2",
+        "pragmatapro": "pragmatapro_5",
+        "sops-nix": "sops-nix_5",
+        "tilde-secrets": "tilde-secrets_5",
         "treefmt": "treefmt_6"
       },
       "locked": {
@@ -8346,21 +9394,21 @@
         "type": "github"
       }
     },
-    "tilde_4": {
+    "tilde_5": {
       "inputs": {
-        "emacs-overlay": "emacs-overlay_5",
-        "flake-compat": "flake-compat_9",
-        "flake-parts": "flake-parts_13",
-        "flake-root": "flake-root_5",
-        "haumea": "haumea_5",
-        "home-manager": "home-manager_5",
+        "emacs-overlay": "emacs-overlay_6",
+        "flake-compat": "flake-compat_11",
+        "flake-parts": "flake-parts_16",
+        "flake-root": "flake-root_6",
+        "haumea": "haumea_6",
+        "home-manager": "home-manager_6",
         "mcp-servers": "mcp-servers",
-        "nix-darwin": "nix-darwin_5",
-        "nixpkgs": "nixpkgs_6",
-        "nixpkgs-master": "nixpkgs-master_5",
-        "pragmatapro": "pragmatapro_5",
-        "sops-nix": "sops-nix_5",
-        "tilde-secrets": "tilde-secrets_5",
+        "nix-darwin": "nix-darwin_6",
+        "nixpkgs": "nixpkgs_8",
+        "nixpkgs-master": "nixpkgs-master_6",
+        "pragmatapro": "pragmatapro_6",
+        "sops-nix": "sops-nix_6",
+        "tilde-secrets": "tilde-secrets_6",
         "treefmt": "treefmt_5"
       },
       "locked": {
@@ -8377,19 +9425,19 @@
         "type": "github"
       }
     },
-    "tilde_5": {
+    "tilde_6": {
       "inputs": {
-        "flake-compat": "flake-compat_10",
-        "flake-parts": "flake-parts_14",
-        "flake-root": "flake-root_6",
-        "haumea": "haumea_6",
-        "home-manager": "home-manager_6",
+        "flake-compat": "flake-compat_12",
+        "flake-parts": "flake-parts_17",
+        "flake-root": "flake-root_7",
+        "haumea": "haumea_7",
+        "home-manager": "home-manager_7",
         "mise": "mise",
-        "nix-darwin": "nix-darwin_6",
-        "nixpkgs": "nixpkgs_7",
+        "nix-darwin": "nix-darwin_7",
+        "nixpkgs": "nixpkgs_9",
         "nixvim": "nixvim",
-        "pragmatapro": "pragmatapro_6",
-        "tilde-secrets": "tilde-secrets_6",
+        "pragmatapro": "pragmatapro_7",
+        "tilde-secrets": "tilde-secrets_7",
         "treefmt": "treefmt_4"
       },
       "locked": {
@@ -8406,22 +9454,22 @@
         "type": "github"
       }
     },
-    "tilde_6": {
+    "tilde_7": {
       "inputs": {
         "attic": "attic",
         "devenv": "devenv",
-        "flake-compat": "flake-compat_14",
-        "flake-parts": "flake-parts_19",
-        "flake-root": "flake-root_7",
-        "haumea": "haumea_7",
-        "home-manager": "home-manager_7",
-        "nix-darwin": "nix-darwin_7",
+        "flake-compat": "flake-compat_16",
+        "flake-parts": "flake-parts_22",
+        "flake-root": "flake-root_8",
+        "haumea": "haumea_8",
+        "home-manager": "home-manager_8",
+        "nix-darwin": "nix-darwin_8",
         "nixago": "nixago",
-        "nixpkgs": "nixpkgs_11",
+        "nixpkgs": "nixpkgs_13",
         "nixvim": "nixvim_2",
-        "pragmatapro": "pragmatapro_7",
+        "pragmatapro": "pragmatapro_8",
         "rippkgs": "rippkgs",
-        "tilde-secrets": "tilde-secrets_7",
+        "tilde-secrets": "tilde-secrets_8",
         "treefmt": "treefmt_3"
       },
       "locked": {
@@ -8438,20 +9486,20 @@
         "type": "github"
       }
     },
-    "tilde_7": {
+    "tilde_8": {
       "inputs": {
         "devenv": "devenv_4",
-        "flake-parts": "flake-parts_23",
-        "flake-root": "flake-root_8",
-        "haumea": "haumea_8",
-        "home-manager": "home-manager_9",
-        "nix-darwin": "nix-darwin_9",
+        "flake-parts": "flake-parts_26",
+        "flake-root": "flake-root_9",
+        "haumea": "haumea_9",
+        "home-manager": "home-manager_10",
+        "nix-darwin": "nix-darwin_10",
         "nixago": "nixago_4",
-        "nixpkgs": "nixpkgs_13",
+        "nixpkgs": "nixpkgs_15",
         "nixvim": "nixvim_3",
-        "pragmatapro": "pragmatapro_8",
+        "pragmatapro": "pragmatapro_9",
         "rippkgs": "rippkgs_2",
-        "tilde-secrets": "tilde-secrets_8",
+        "tilde-secrets": "tilde-secrets_9",
         "treefmt": "treefmt_2"
       },
       "locked": {
@@ -8468,17 +9516,17 @@
         "type": "github"
       }
     },
-    "tilde_8": {
+    "tilde_9": {
       "inputs": {
         "devenv": "devenv_6",
-        "flake-parts": "flake-parts_27",
-        "flake-root": "flake-root_9",
-        "haumea": "haumea_9",
-        "home-manager": "home-manager_11",
-        "nix-darwin": "nix-darwin_11",
-        "nixpkgs": "nixpkgs_14",
+        "flake-parts": "flake-parts_30",
+        "flake-root": "flake-root_10",
+        "haumea": "haumea_10",
+        "home-manager": "home-manager_12",
+        "nix-darwin": "nix-darwin_12",
+        "nixpkgs": "nixpkgs_16",
         "nixvim": "nixvim_4",
-        "pragmatapro": "pragmatapro_9",
+        "pragmatapro": "pragmatapro_10",
         "treefmt": "treefmt"
       },
       "locked": {
@@ -8498,6 +9546,8 @@
     "treefmt": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -8541,11 +9591,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1786901030,
-        "narHash": "sha256-WSFCsDSE5ffgD2MqzkM2CYjeFiKhRF/dJUN8uedb6YE=",
+        "lastModified": 1791885023,
+        "narHash": "sha256-C3alQ2MEt0zVrUSho5NUDo3jmhbff72++bfwoqT9Omo=",
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "rev": "27b3b12a8e6375f28ebe122f07d230ca5459bbfa",
+        "rev": "0d6d739a833ba9a9c93034862e4a7b061a062a1c",
         "type": "github"
       },
       "original": {
@@ -8593,6 +9643,35 @@
         ]
       },
       "locked": {
+        "lastModified": 1786901030,
+        "narHash": "sha256-WSFCsDSE5ffgD2MqzkM2CYjeFiKhRF/dJUN8uedb6YE=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "27b3b12a8e6375f28ebe122f07d230ca5459bbfa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_4": {
+      "inputs": {
+        "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "tilde-secrets",
+          "tilde",
+          "llm-agents",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
         "lastModified": 1780220602,
         "narHash": "sha256-eynAfOmbmxJnkp7YewvCEbShNnnYJ9gLLqkzsYtBPeM=",
         "owner": "numtide",
@@ -8606,9 +9685,11 @@
         "type": "github"
       }
     },
-    "treefmt-nix_4": {
+    "treefmt-nix_5": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -8639,9 +9720,31 @@
         "type": "github"
       }
     },
+    "treefmt_10": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796276933,
+        "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
     "treefmt_2": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -8688,6 +9791,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixpkgs"
         ]
       },
@@ -8708,6 +9813,8 @@
     "treefmt_4": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -8746,6 +9853,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixpkgs"
         ]
       },
@@ -8766,6 +9875,8 @@
     "treefmt_6": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "tilde-secrets",
           "tilde",
           "tilde-secrets",
@@ -8796,6 +9907,8 @@
           "tilde",
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixpkgs"
         ]
       },
@@ -8818,6 +9931,8 @@
         "nixpkgs": [
           "tilde-secrets",
           "tilde",
+          "tilde-secrets",
+          "tilde",
           "nixpkgs"
         ]
       },
@@ -8838,15 +9953,17 @@
     "treefmt_9": {
       "inputs": {
         "nixpkgs": [
+          "tilde-secrets",
+          "tilde",
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1796276933,
-        "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
+        "lastModified": 1786901030,
+        "narHash": "sha256-WSFCsDSE5ffgD2MqzkM2CYjeFiKhRF/dJUN8uedb6YE=",
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
+        "rev": "27b3b12a8e6375f28ebe122f07d230ca5459bbfa",
         "type": "github"
       },
       "original": {

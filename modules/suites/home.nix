@@ -18,6 +18,7 @@ with profiles;
     man
     navi
     paths
+    rex
     rippkgs
     sops
     starship
@@ -39,7 +40,6 @@ with profiles;
     gh
     mcp.context7
     mcp.default
-    mcp.github.default
     mcp.memory
     mcp.nixos
     mise
