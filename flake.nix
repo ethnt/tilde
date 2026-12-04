@@ -111,6 +111,7 @@
 
           overlays = with inputs; [
             self.overlays.default
+            self.overlays.python-packages
             pragmatapro.overlays.default
             emacs-overlay.overlays.default
             llm-agents.overlays.shared-nixpkgs
