@@ -43,10 +43,10 @@ jobs:
         architecture:
         - aarch64-darwin
         package:
-        - firehydrant-mcp
         - oh-my-tmux
         - postgres-mcp
         - sf-pro
+        - transcend-consent-mcp
 name: Build packages
 'on':
   push:
