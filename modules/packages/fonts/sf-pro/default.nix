@@ -1,38 +1,51 @@
-{ stdenv
-, lib
-, fetchFromGitHub
+{ lib
+, stdenvNoCC
+, fetchurl
+, _7zz
 ,
 }:
 
-stdenv.mkDerivation {
+stdenvNoCC.mkDerivation {
   pname = "sf-pro";
-  version = "2021-06-22";
+  version = "0-unstable-2026-12-03";
 
-  src = fetchFromGitHub {
-    owner = "sahibjotsaggu";
-    repo = "San-Francisco-Pro-Fonts";
-    rev = "8bfea09aa6f1139479f80358b2e1e5c6dc991a58";
-    hash = "sha256-mAXExj8n8gFHq19HfGy4UOJYKVGPYgarGd/04kUIqX4=";
+  src = fetchurl {
+    name = "SF-Pro.dmg";
+    urls = [
+      "https://web.archive.org/web/20261208170050id_/https://devimages-cdn.apple.com/design/resources/download/SF-Pro.dmg"
+      "https://devimages-cdn.apple.com/design/resources/download/SF-Pro.dmg"
+    ];
+    hash = "sha256-CtitFyghLPSBIGyYseX4r+bo2XPhTRw30SXW5Uma1u0=";
   };
+
+  nativeBuildInputs = [ _7zz ];
+
+  unpackPhase = ''
+    runHook preUnpack
+
+    7zz x -y "$src" -odmg > /dev/null
+    7zz x -y dmg/*.pkg -opkg > /dev/null
+    7zz x -y pkg/*.pkg/Payload -opayload > /dev/null
+    7zz x -y 'payload/Payload~' -oroot > /dev/null
+
+    runHook postUnpack
+  '';
+
+  sourceRoot = "root/Library/Fonts";
 
   installPhase = ''
     runHook preInstall
 
-    install -Dm644 *.otf -t "$out/share/fonts/opentype/"
-    install -Dm644 *.ttf -t "$out/share/fonts/truetype/"
+    install -m444 -Dt $out/share/fonts/opentype *.otf
+    install -m444 -Dt $out/share/fonts/truetype *.ttf
 
     runHook postInstall
   '';
 
   meta = {
+    description = "Apple San Francisco Pro font";
     homepage = "https://developer.apple.com/fonts/";
-    description = ''
-      This neutral, flexible, sans-serif typeface is the system font for iOS,
-      iPad OS, macOS and tvOS. SF Pro features nine weights, variable optical
-      sizes for optimal legibility, and includes a rounded variant. SF Pro
-      supports over 150 languages across Latin, Greek, and Cyrillic scripts.
-    '';
-    platforms = lib.platforms.all;
     license = lib.licenses.unfree;
+    platforms = lib.platforms.all;
   };
 }
