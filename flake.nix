@@ -63,6 +63,9 @@
     pragmatapro.inputs.nixpkgs.follows = "nixpkgs";
     pragmatapro.inputs.flake-parts.follows = "flake-parts";
 
+    rex.url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz";
+    rex.inputs.nixpkgs.follows = "nixpkgs";
+
     actions-nix.url = "github:nialov/actions.nix";
     actions-nix.inputs.nixpkgs.follows = "nixpkgs";
 
@@ -111,6 +114,7 @@
 
           overlays = with inputs; [
             self.overlays.default
+            self.overlays.python-packages
             pragmatapro.overlays.default
             emacs-overlay.overlays.default
             llm-agents.overlays.shared-nixpkgs

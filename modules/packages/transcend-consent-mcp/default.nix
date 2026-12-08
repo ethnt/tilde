@@ -12,7 +12,7 @@
 
 stdenv.mkDerivation rec {
   pname = "transcend-consent-mcp";
-  version = "@transcend-io/privacy-types@6.7.0";
+  version = "@transcend-io/airgap.js-types@14.8.0";
 
   src = fetchFromGitHub {
     owner = "transcend-io";

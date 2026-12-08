@@ -6,7 +6,11 @@ let
   l = inputs.nixpkgs.lib // builtins;
 
   sharedModules =
-    l.attrValues flake.homeModules ++ (with inputs; [ sops-nix.homeManagerModules.sops ]);
+    l.attrValues flake.homeModules
+    ++ (with inputs; [
+      sops-nix.homeManagerModules.sops
+      rex.homeManagerModules.default
+    ]);
 
   extraSpecialArgs = {
     inherit flake inputs secrets;

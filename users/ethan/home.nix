@@ -9,6 +9,7 @@
     (with suites; base ++ development ++ identity)
     ++ (with profiles; [
       elixir
+      mcp.github.default
       mise
       nodejs
       tools.media-management
