@@ -33,11 +33,12 @@ with profiles;
 
   development = [
     claude-code
+    gh
     git.common
     git.difftastic
     git.mergiraf
     git.worktrunk
-    gh
+    mcp.chrome-devtools
     mcp.context7
     mcp.default
     mcp.memory
@@ -51,15 +52,18 @@ with profiles;
 
   identity = [ gnupg.default ];
 
-  work = [ git.large-repos ];
+  work = [
+    git.large-repos
+    mcp.vercel
+  ];
 
   minimal = [
     autojump
     bat
     fish
     fzf
-    git.common
     gh
+    git.common
     navi
     starship
     tools.common

@@ -4,6 +4,7 @@
   perSystem = { config, pkgs, ... }: {
     overlayAttrs = {
       inherit (config.packages)
+        chrome-devtools-mcp
         oh-my-tmux
         postgres-mcp
         sf-pro
@@ -12,6 +13,7 @@
     };
 
     packages = {
+      chrome-devtools-mcp = pkgs.callPackage ./chrome-devtools-mcp { };
       oh-my-tmux = pkgs.callPackage ./oh-my-tmux { };
       postgres-mcp = pkgs.callPackage ./postgres-mcp { };
       sf-pro = pkgs.callPackage ./fonts/sf-pro { };

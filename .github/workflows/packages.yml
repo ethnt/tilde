@@ -43,6 +43,7 @@ jobs:
         architecture:
         - aarch64-darwin
         package:
+        - chrome-devtools-mcp
         - oh-my-tmux
         - postgres-mcp
         - sf-pro

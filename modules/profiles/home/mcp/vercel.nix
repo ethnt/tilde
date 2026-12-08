@@ -1,0 +1,6 @@
+{
+  programs.mcp.servers.vercel = {
+    type = "http";
+    url = "https://mcp.vercel.com";
+  };
+}
