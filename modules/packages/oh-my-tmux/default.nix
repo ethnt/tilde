@@ -1,8 +1,11 @@
-{ stdenv, lib }:
+{ stdenv
+, lib
+,
+}:
 
 stdenv.mkDerivation {
   pname = "oh-my-tmux";
-  version = "2026-08-08";
+  version = "0-unstable-2026-08-08";
 
   # fetchFromGitHub has trouble with the extracted directory from the ZIP file having a
   # preceding dot, so use fetchTarball instead

@@ -24,7 +24,12 @@ stdenv.mkDerivation rec {
   pnpmWorkspaces = [ "@transcend-io/mcp-server-consent..." ];
 
   pnpmDeps = fetchPnpmDeps {
-    inherit pname version src pnpmWorkspaces;
+    inherit
+      pname
+      version
+      src
+      pnpmWorkspaces
+      ;
     pnpm = pnpm_10;
     fetcherVersion = 4;
     hash = "sha256-P3ruuJDgxE2vJuz9Pe1rlLUqU6VIKwwNxhGxQngygKE=";
@@ -64,7 +69,10 @@ stdenv.mkDerivation rec {
   '';
 
   passthru.updateScript = nix-update-script {
-    extraArgs = [ "--version-regex" "@transcend-io/mcp-server-consent@(.*)" ];
+    extraArgs = [
+      "--version-regex"
+      "@transcend-io/mcp-server-consent@(.*)"
+    ];
   };
 
   meta = {
