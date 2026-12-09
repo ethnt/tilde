@@ -5,9 +5,9 @@
   ...
 }:
 let
-  transcend-consent-mcp-wrapper = pkgs.writeShellScript "transcend-consent-mcp-wrapper" ''
+  transcend-mcp-wrapper = pkgs.writeShellScript "transcend-mcp-wrapper" ''
     export TRANSCEND_API_KEY="$(cat ${config.sops.secrets.transcend_consent_mcp_api_key.path})"
-    exec ${lib.getExe pkgs.transcend-consent-mcp}
+    exec ${lib.getExe pkgs.transcend-mcp}
   '';
 in
 {
@@ -15,8 +15,8 @@ in
     transcend_consent_mcp_api_key.sopsFile = ./secrets.json;
   };
 
-  programs.mcp.servers.transcend-consent = {
-    command = toString transcend-consent-mcp-wrapper;
+  programs.mcp.servers.transcend = {
+    command = toString transcend-mcp-wrapper;
     env = {
       TRANSCEND_API_URL = "https://api.us.transcend.io";
     };

@@ -11,17 +11,17 @@
 }:
 
 stdenv.mkDerivation rec {
-  pname = "transcend-consent-mcp";
-  version = "@transcend-io/airgap.js-types@14.8.0";
+  pname = "transcend-mcp";
+  version = "2.6.1";
 
   src = fetchFromGitHub {
     owner = "transcend-io";
     repo = "tools";
-    tag = "@transcend-io/mcp-server-consent@${version}";
-    hash = "sha256-eHzqW2rChQeRp8eu4fCXvkNyTA6ekotQWLeJgvjNc9U=";
+    tag = "@transcend-io/mcp@${version}";
+    hash = "sha256-dLx2TQbWb6OLxX0hb+Y7sWWvmMhvrICxUCz7Q2Xsqg0=";
   };
 
-  pnpmWorkspaces = [ "@transcend-io/mcp-server-consent..." ];
+  pnpmWorkspaces = [ "@transcend-io/mcp..." ];
 
   pnpmDeps = fetchPnpmDeps {
     inherit
@@ -32,7 +32,7 @@ stdenv.mkDerivation rec {
       ;
     pnpm = pnpm_10;
     fetcherVersion = 4;
-    hash = "sha256-P3ruuJDgxE2vJuz9Pe1rlLUqU6VIKwwNxhGxQngygKE=";
+    hash = "sha256-/EApy5EBMFyDm0iOy4oKePIw2VLztH5uBudtB93dn2o=";
   };
 
   nativeBuildInputs = [
@@ -45,9 +45,9 @@ stdenv.mkDerivation rec {
   buildPhase = ''
     runHook preBuild
 
-    pnpm --filter="@transcend-io/mcp-server-consent..." build
+    pnpm exec turbo run build --filter="@transcend-io/mcp..."
 
-    pnpm --filter="@transcend-io/mcp-server-consent" exec \
+    pnpm --filter="@transcend-io/mcp" exec \
       tsdown src/cli.ts \
       --deps.alwaysBundle '/.*/' \
       --no-dts --no-sourcemap --no-clean \
@@ -59,11 +59,11 @@ stdenv.mkDerivation rec {
   installPhase = ''
     runHook preInstall
 
-    install -Dm755 "$NIX_BUILD_TOP/dist-standalone/cli.mjs" \
-      "$out/lib/transcend-consent-mcp/cli.mjs"
+    mkdir -p "$out/lib"
+    cp -r "$NIX_BUILD_TOP/dist-standalone" "$out/lib/transcend-mcp"
 
-    makeWrapper ${lib.getExe nodejs} "$out/bin/transcend-mcp-consent" \
-      --add-flags "$out/lib/transcend-consent-mcp/cli.mjs"
+    makeWrapper ${lib.getExe nodejs} "$out/bin/transcend-mcp" \
+      --add-flags "$out/lib/transcend-mcp/cli.mjs"
 
     runHook postInstall
   '';
@@ -71,15 +71,15 @@ stdenv.mkDerivation rec {
   passthru.updateScript = nix-update-script {
     extraArgs = [
       "--version-regex"
-      "@transcend-io/mcp-server-consent@(.*)"
+      "@transcend-io/mcp@(.*)"
     ];
   };
 
   meta = {
-    description = "Transcend MCP server for consent management";
-    homepage = "https://github.com/transcend-io/tools/tree/main/packages/mcp/mcp-server-consent";
+    description = "Transcend MCP server with all domain tools";
+    homepage = "https://github.com/transcend-io/tools/tree/main/packages/mcp/mcp";
     license = lib.licenses.asl20;
     platforms = lib.platforms.all;
-    mainProgram = "transcend-mcp-consent";
+    mainProgram = "transcend-mcp";
   };
 }

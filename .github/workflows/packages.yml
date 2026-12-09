@@ -47,7 +47,7 @@ jobs:
         - oh-my-tmux
         - postgres-mcp
         - sf-pro
-        - transcend-consent-mcp
+        - transcend-mcp
 name: Build packages
 'on':
   push:
