@@ -1,14 +1,18 @@
-{ stdenv, lib }:
+{ stdenv
+, lib
+, fetchFromGitHub
+}:
 
 stdenv.mkDerivation {
   pname = "oh-my-tmux";
-  version = "2026-08-08";
+  version = "0-unstable-2026-08-08";
 
-  # fetchFromGitHub has trouble with the extracted directory from the ZIP file having a
-  # preceding dot, so use fetchTarball instead
-  src = fetchTarball {
-    url = "https://github.com/gpakosz/.tmux/archive/58a3dcc0d718ec0fa1c0d5a2fddd640a1ad7a5b7.tar.gz";
-    sha256 = "sha256-YDzbZVFhrAMBhOI8HVDxR3rEPkrEwG57IUbnZicmfn4=";
+  src = fetchFromGitHub {
+    name = "oh-my-tmux";
+    owner = "gpakosz";
+    repo = ".tmux";
+    rev = "58a3dcc0d718ec0fa1c0d5a2fddd640a1ad7a5b7";
+    hash = "sha256-YDzbZVFhrAMBhOI8HVDxR3rEPkrEwG57IUbnZicmfn4=";
   };
 
   dontConfigure = true;

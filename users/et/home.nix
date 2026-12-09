@@ -21,7 +21,7 @@
       ./profiles/jujutsu.nix
       ./profiles/mcp/figma.nix
       ./profiles/mcp/postgres/default.nix
-      ./profiles/mcp/transcend-consent/default.nix
+      ./profiles/mcp/transcend/default.nix
       ./profiles/tmuxp.nix
       ./profiles/tools.nix
       ./profiles/vscode.nix
