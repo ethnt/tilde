@@ -1,8 +1,9 @@
 # Backport of nix-community/home-manager#10067
-{ config
-, lib
-, pkgs
-, ...
+{
+  config,
+  lib,
+  pkgs,
+  ...
 }:
 
 let
