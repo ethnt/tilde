@@ -1,13 +1,13 @@
-{ lib
-, stdenv
-, fetchFromGitHub
-, nodejs
-, pnpm_10
-, fetchPnpmDeps
-, pnpmConfigHook
-, makeWrapper
-, nix-update-script
-,
+{
+  lib,
+  stdenv,
+  fetchFromGitHub,
+  nodejs,
+  pnpm_10,
+  fetchPnpmDeps,
+  pnpmConfigHook,
+  makeWrapper,
+  nix-update-script,
 }:
 
 stdenv.mkDerivation rec {

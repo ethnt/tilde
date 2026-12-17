@@ -1,10 +1,10 @@
-{ lib
-, stdenvNoCC
-, fetchurl
-, nodejs
-, makeWrapper
-, nix-update-script
-,
+{
+  lib,
+  stdenvNoCC,
+  fetchurl,
+  nodejs,
+  makeWrapper,
+  nix-update-script,
 }:
 
 stdenvNoCC.mkDerivation rec {
