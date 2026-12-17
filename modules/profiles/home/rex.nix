@@ -2,6 +2,8 @@
   programs.rex = {
     enable = true;
 
+    sshGuard = false;
+
     config = ''
       rex.bind("alt+cmd+t", "client.theme.import")
       rex.bind("shift+cmd+t", "client.theme.change")
@@ -132,7 +134,7 @@
     '';
 
     client.settings = {
-      "interface.appearance.scheme" = "auto";
+      "interface.appearance.scheme" = "dark";
       "interface.app_icon.show_app_icon" = "dock_only";
       "interface.pane_padding.horizontal" = 8;
       "interface.toolbar.layout" = "left";

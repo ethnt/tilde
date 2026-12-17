@@ -8464,11 +8464,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796422057,
-        "narHash": "sha256-ZsXVVE5aPiBpFdZcXqX9u6CdlDuXZehvEj9WAb/HBtw=",
+        "lastModified": 1797519814,
+        "narHash": "sha256-OZtFOjwxYlPsTMXHa1nnNtGYHwWBWawwyfBNtl8SYlg=",
         "ref": "refs/heads/main",
-        "rev": "bb0b1e3ba3310d0d1af4277b0e3fd81e41f50560",
-        "revCount": 47,
+        "rev": "2d792debd3686ffe4939c6e5ed31ed2a73ebf736",
+        "revCount": 48,
         "type": "git",
         "url": "ssh://git@github.com/ethnt/tilde-secrets"
       },
