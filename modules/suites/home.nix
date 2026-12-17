@@ -47,6 +47,7 @@ with profiles;
     opencode.default
     pi.default
     tuicr
+    worktrunk
     vscode
   ];
 
