@@ -130,6 +130,26 @@
         "type": "github"
       }
     },
+    "agent-skills": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795905462,
+        "narHash": "sha256-oclABsy5ng/iVA4OHtdxQVVN2ooVNBniWINnybJDJd4=",
+        "owner": "Kyure-A",
+        "repo": "agent-skills-nix",
+        "rev": "6286dc27cb0dc3eb8eb3eea50d750efd54bdfc07",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Kyure-A",
+        "repo": "agent-skills-nix",
+        "type": "github"
+      }
+    },
     "attic": {
       "inputs": {
         "crane": "crane",
@@ -7863,6 +7883,7 @@
     "root": {
       "inputs": {
         "actions-nix": "actions-nix",
+        "agent-skills": "agent-skills",
         "emacs-overlay": "emacs-overlay",
         "flake-compat": "flake-compat_2",
         "flake-parts": "flake-parts_2",
@@ -8464,17 +8485,16 @@
         ]
       },
       "locked": {
+        "dirtyRev": "2d792debd3686ffe4939c6e5ed31ed2a73ebf736-dirty",
+        "dirtyShortRev": "2d792de-dirty",
         "lastModified": 1797519814,
-        "narHash": "sha256-OZtFOjwxYlPsTMXHa1nnNtGYHwWBWawwyfBNtl8SYlg=",
-        "ref": "refs/heads/main",
-        "rev": "2d792debd3686ffe4939c6e5ed31ed2a73ebf736",
-        "revCount": 48,
+        "narHash": "sha256-P46kw3OYcW/3Urffr42nH+3U2R7MXcFEzu2BLdn0LtI=",
         "type": "git",
-        "url": "ssh://git@github.com/ethnt/tilde-secrets"
+        "url": "file:///Users/et/Workspace/personal/tilde-secrets"
       },
       "original": {
         "type": "git",
-        "url": "ssh://git@github.com/ethnt/tilde-secrets"
+        "url": "file:///Users/et/Workspace/personal/tilde-secrets"
       }
     },
     "tilde-secrets_2": {
