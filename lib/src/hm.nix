@@ -10,6 +10,7 @@ let
     ++ (with inputs; [
       sops-nix.homeManagerModules.sops
       rex.homeManagerModules.default
+      agent-skills.homeManagerModules.default
     ]);
 
   extraSpecialArgs = {

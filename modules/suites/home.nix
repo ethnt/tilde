@@ -54,6 +54,7 @@ with profiles;
   identity = [ gnupg.default ];
 
   work = [
+    agent-skills
     git.large-repos
     mcp.vercel
   ];
