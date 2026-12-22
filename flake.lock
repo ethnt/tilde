@@ -8485,16 +8485,17 @@
         ]
       },
       "locked": {
-        "dirtyRev": "2d792debd3686ffe4939c6e5ed31ed2a73ebf736-dirty",
-        "dirtyShortRev": "2d792de-dirty",
-        "lastModified": 1797519814,
+        "lastModified": 1797632531,
         "narHash": "sha256-P46kw3OYcW/3Urffr42nH+3U2R7MXcFEzu2BLdn0LtI=",
+        "ref": "refs/heads/main",
+        "rev": "8eaa57870b746eea5df7e5631e82bc14a50ffa1f",
+        "revCount": 49,
         "type": "git",
-        "url": "file:///Users/et/Workspace/personal/tilde-secrets"
+        "url": "ssh://git@github.com/ethnt/tilde-secrets"
       },
       "original": {
         "type": "git",
-        "url": "file:///Users/et/Workspace/personal/tilde-secrets"
+        "url": "ssh://git@github.com/ethnt/tilde-secrets"
       }
     },
     "tilde-secrets_2": {
