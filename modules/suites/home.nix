@@ -47,12 +47,14 @@ with profiles;
     opencode.default
     pi.default
     tuicr
+    worktrunk
     vscode
   ];
 
   identity = [ gnupg.default ];
 
   work = [
+    agent-skills
     git.large-repos
     mcp.vercel
   ];
