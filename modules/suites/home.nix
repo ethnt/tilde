@@ -18,7 +18,6 @@ with profiles;
     man
     navi
     paths
-    rex
     rippkgs
     sops
     starship
@@ -57,6 +56,7 @@ with profiles;
     agent-skills
     git.large-repos
     mcp.vercel
+    rex
   ];
 
   minimal = [
