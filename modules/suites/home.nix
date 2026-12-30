@@ -18,7 +18,6 @@ with profiles;
     man
     navi
     paths
-    rex
     rippkgs
     sops
     starship
@@ -47,14 +46,17 @@ with profiles;
     opencode.default
     pi.default
     tuicr
+    worktrunk
     vscode
   ];
 
   identity = [ gnupg.default ];
 
   work = [
+    agent-skills
     git.large-repos
     mcp.vercel
+    rex
   ];
 
   minimal = [
