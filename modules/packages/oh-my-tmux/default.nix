@@ -2,6 +2,7 @@
   stdenv,
   lib,
   fetchFromGitHub,
+  nix-update-script,
 }:
 
 stdenv.mkDerivation {
@@ -27,6 +28,10 @@ stdenv.mkDerivation {
 
     runHook postInstall
   '';
+
+  passthru.updateScript = nix-update-script {
+    extraArgs = [ "--version=branch=master" ];
+  };
 
   meta = {
     homepage = "https://github.com/gpakosz/.tmux";

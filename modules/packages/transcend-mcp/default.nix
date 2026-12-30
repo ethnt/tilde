@@ -12,13 +12,13 @@
 
 stdenv.mkDerivation rec {
   pname = "transcend-mcp";
-  version = "2.6.1";
+  version = "2.7.4";
 
   src = fetchFromGitHub {
     owner = "transcend-io";
     repo = "tools";
     tag = "@transcend-io/mcp@${version}";
-    hash = "sha256-dLx2TQbWb6OLxX0hb+Y7sWWvmMhvrICxUCz7Q2Xsqg0=";
+    hash = "sha256-QDYSfVCtPrOf94Kqz5LeXgHbKrIohW+p9gareL6JHFo=";
   };
 
   pnpmWorkspaces = [ "@transcend-io/mcp..." ];
@@ -32,7 +32,7 @@ stdenv.mkDerivation rec {
       ;
     pnpm = pnpm_10;
     fetcherVersion = 4;
-    hash = "sha256-/EApy5EBMFyDm0iOy4oKePIw2VLztH5uBudtB93dn2o=";
+    hash = "sha256-28nTH6Xe3v/MuJU6I5sQovcENJquP3Oj6GnyNnov9as=";
   };
 
   nativeBuildInputs = [

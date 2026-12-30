@@ -78,3 +78,7 @@ restart-linux-builder:
     sudo launchctl unload -w /Library/LaunchDaemons/org.nixos.linux-builder.plist
     sudo launchctl load -w /Library/LaunchDaemons/org.nixos.linux-builder.plist
     sudo launchctl kickstart -kp system/org.nixos.linux-builder
+
+[doc("Update a package using `nix-update`")]
+update-package package:
+    nix-update --flake --use-update-script {{ package}}
